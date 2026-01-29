@@ -1,0 +1,2127 @@
+id: defcf349-6061-3bdf-8378-c8b213debf79
+name: Toast_RYNO
+created: 1768514423629
+updated: 1769630057904
+last_cast: 1769546748487
+cooldown_expiration: 0
+last_death_location: 13016.778591200251,96.0,-14782.857634466796,world,206.4037,22.499933
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 1
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells:
+  cluster:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  torture|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  flare:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  mob|3:
+    cast_count: 1
+    last_cast: 1768934484763
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  torch|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  sunstrike|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  counterspell|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  rocket:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  bring:
+    cast_count: 0
+    last_cast: 1769200046617
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  stream|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  cure:
+    cast_count: 0
+    last_cast: 1768514750822
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  nuke|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  reflect:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  music:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  projector:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  flare|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  lockpick:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  push|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  fire:
+    cast_count: 12
+    last_cast: 1768515627579
+    last_earn: 1768515546153
+    cooldown_expiration: 0
+    charges: 0.0
+  farm:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  fireball|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  homing:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  silence:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  magichat:
+    cast_count: 1
+    last_cast: 1769009747453
+    last_earn: 0
+    cooldown_expiration: 1769009757453
+    charges: 0.0
+  throwsword:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  lightning:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  rubberize:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  lightning|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  grow:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  shrink:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  night:
+    cast_count: 1
+    last_cast: 1769546748492
+    last_earn: 0
+    cooldown_expiration: 1769548548492
+    charges: 0.0
+  heal|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  mount:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  toss:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  tornado|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  horse:
+    cast_count: 4
+    last_cast: 1768587889370
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  tamepet:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  shuriken:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  poison|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  vengeance|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  singularity|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  sponge:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  vengeance:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  silence|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  boomstown:
+    cast_count: 9
+    last_cast: 1768588937457
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  addspell:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  critical|3:
+    cast_count: 43
+    last_cast: 1769109052134
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  hookshot:
+    cast_count: 9
+    last_cast: 1768853158407
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow_fire:
+    cast_count: 0
+    last_cast: 1768589049784
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  recall_death:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  smite|3:
+    cast_count: 36
+    last_cast: 1769009234279
+    last_earn: 0
+    cooldown_expiration: 1768923510069
+    charges: 0.0
+  mine:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  chop|3:
+    cast_count: 7
+    last_cast: 1769197256177
+    last_earn: 1769197216376
+    cooldown_expiration: 1769197261177
+    charges: 0.0
+  sweep:
+    cast_count: 38
+    last_cast: 1768935550643
+    last_earn: 1768935547090
+    cooldown_expiration: 0
+    charges: 0.0
+  poison:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  curse|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  wolf:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  railgun:
+    cast_count: 67
+    last_cast: 1768922908898
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  meteor:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  laser|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  frost|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  familiar:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  blast:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  boomerang:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  monster:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  pull:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  torture:
+    cast_count: 13
+    last_cast: 1768589026959
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  cloak:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  glide:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  grab:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  secure|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  smite:
+    cast_count: 31
+    last_cast: 1768922716799
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  gasp:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  entangle:
+    cast_count: 40
+    last_cast: 1768849441418
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  meteor|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  fling:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  bomb:
+    cast_count: 0
+    last_cast: 1768853166705
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  secure:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  stun:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  extinguish:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  sunstrike:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  neutron:
+    cast_count: 3
+    last_cast: 1768588720852
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  eat_food:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow_blink:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  missile:
+    cast_count: 0
+    last_cast: 1768576931414
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  wound|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  hat:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow_grapple:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  aqualung:
+    cast_count: 1
+    last_cast: 1768923833775
+    last_earn: 0
+    cooldown_expiration: 1768923893775
+    charges: 0.0
+  workbench:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  vanish:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrowrain|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  reflect|5:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  levitate:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  gather:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  boon|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  shell:
+    cast_count: 15
+    last_cast: 1768515641942
+    last_earn: 1768515502841
+    cooldown_expiration: 0
+    charges: 0.0
+  blind:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  boon:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  boom:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  emp:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  blink:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  blast|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  wave:
+    cast_count: 0
+    last_cast: 1768922719197
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  stoneshop:
+    cast_count: 0
+    last_cast: 1769020698747
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  bomb|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  lava:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  laser:
+    cast_count: 1
+    last_cast: 1768515691107
+    last_earn: 1768515692759
+    cooldown_expiration: 0
+    charges: 0.0
+  icbm:
+    cast_count: 5
+    last_cast: 1768588491981
+    last_earn: 1768515554703
+    cooldown_expiration: 0
+    charges: 0.0
+  grenade|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow_light:
+    cast_count: 0
+    last_cast: 1768515402273
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  disarm|3:
+    cast_count: 9
+    last_cast: 1768935544091
+    last_earn: 1768935525288
+    cooldown_expiration: 0
+    charges: 0.0
+  boom|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  holylight:
+    cast_count: 3
+    last_cast: 1768515727538
+    last_earn: 1768515723783
+    cooldown_expiration: 0
+    charges: 0.0
+  masterattack:
+    cast_count: 216
+    last_cast: 1769009489739
+    last_earn: 0
+    cooldown_expiration: 1769009490739
+    charges: 0.0
+  platform|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow_poison:
+    cast_count: 1
+    last_cast: 1769009955953
+    last_earn: 1769009956151
+    cooldown_expiration: 0
+    charges: 0.0
+  tame:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow_shock:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow_regular:
+    cast_count: 1
+    last_cast: 1769009939551
+    last_earn: 1769009939901
+    cooldown_expiration: 0
+    charges: 0.0
+  hat|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  blob|4:
+    cast_count: 1
+    last_cast: 1768934586800
+    last_earn: 1768934587054
+    cooldown_expiration: 0
+    charges: 0.0
+  colorshop:
+    cast_count: 2
+    last_cast: 1768934393604
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  bubble|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  grant:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  wither:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  missile|5:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  stash:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  mob:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  sparkle:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  invincible:
+    cast_count: 16
+    last_cast: 1768923619529
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  commandspell:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  gills:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  tracking:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  upgrades:
+    cast_count: 2
+    last_cast: 1768923069976
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  peek|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  monster|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  pollinate:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  neutron|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  frost:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  weather:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  portal:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  phase:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  rolldice:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  blind|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  tendril:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  kamikaze:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  chop:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  push:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  mine|6:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  curse:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  sticky:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  lift:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  reset:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  force:
+    cast_count: 36
+    last_cast: 1768921818885
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow|6:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  blessing:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  workbench|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  damage:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  petrify:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  railgun|3:
+    cast_count: 8
+    last_cast: 1768923165974
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  anvil:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  disposal:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  controlsmenu:
+    cast_count: 0
+    last_cast: 1768576184968
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  dragonball:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  nuke:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  walls:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  goto:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  bubble:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  stream:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  kindletron_smash:
+    cast_count: 2
+    last_cast: 1768923284090
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  recall:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  homing|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  fireball:
+    cast_count: 7
+    last_cast: 1768515639294
+    last_earn: 1768515631227
+    cooldown_expiration: 0
+    charges: 0.0
+  tornado:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  fury:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  counterspell:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  chainlightning|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  torch:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  superkill:
+    cast_count: 2
+    last_cast: 1768849680727
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  kill:
+    cast_count: 0
+    last_cast: 1769199989823
+    last_earn: 0
+    cooldown_expiration: 1769200019823
+    charges: 0.0
+  gatling:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  peek:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  piggyback:
+    cast_count: 1
+    last_cast: 1768923314775
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  soulburn|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  wave|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  gatling|2:
+    cast_count: 13
+    last_cast: 1768923218131
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  phasebackup:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  growth|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  petrify|3:
+    cast_count: 10
+    last_cast: 1768940173549
+    last_earn: 1768940150350
+    cooldown_expiration: 1768923507366
+    charges: 0.0
+  soulburn:
+    cast_count: 2
+    last_cast: 1768849772781
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  admission|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow:
+    cast_count: 5
+    last_cast: 1768514466938
+    last_earn: 1768514464385
+    cooldown_expiration: 0
+    charges: 0.0
+  kill|3:
+    cast_count: 28
+    last_cast: 1769528603541
+    last_earn: 1769109052146
+    cooldown_expiration: 1769528633541
+    charges: 0.0
+  cure|5:
+    cast_count: 1
+    last_cast: 1769200045437
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow_ice:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  flashbang:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  whip:
+    cast_count: 3
+    last_cast: 1768923486080
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  shuriken|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  cage:
+    cast_count: 6
+    last_cast: 1768849837255
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  fling|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  tag:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  tracking|5:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  day:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  recall|5:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  wither|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  grenade:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  stun|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  backflip:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  capture:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  earthquake:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  admission:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  sticky|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  disarm:
+    cast_count: 4
+    last_cast: 1768587910327
+    last_earn: 1768577203992
+    cooldown_expiration: 0
+    charges: 0.0
+  feed:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  blob:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  fury|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  base_passive:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  collapse|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  chainlightning:
+    cast_count: 0
+    last_cast: 1768514607200
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  dash:
+    cast_count: 6
+    last_cast: 1768923096789
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  airscooter:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  tent:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  lava|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  sandblast|2:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  critical:
+    cast_count: 40
+    last_cast: 1768922908856
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  volley:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  appearanceshop:
+    cast_count: 15
+    last_cast: 1768934389164
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  cluster|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  sandblast:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  platform:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  shell|4:
+    cast_count: 3
+    last_cast: 1768923144506
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  flamethrower|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  harden:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  breach|3:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  superheal:
+    cast_count: 70
+    last_cast: 1769009760002
+    last_earn: 1769009721401
+    cooldown_expiration: 0
+    charges: 0.0
+  wound:
+    cast_count: 6
+    last_cast: 1768922859807
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  flamethrower:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  cat:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  heal:
+    cast_count: 16
+    last_cast: 1768515715924
+    last_earn: 1768515710867
+    cooldown_expiration: 0
+    charges: 0.0
+  airstrike:
+    cast_count: 16
+    last_cast: 1768850042492
+    last_earn: 1768515566708
+    cooldown_expiration: 0
+    charges: 0.0
+  singularity:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  progressmenu:
+    cast_count: 26
+    last_cast: 1769020787781
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  ghast:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  breach:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  harden|5:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  powerstone:
+    cast_count: 7
+    last_cast: 1769055503435
+    last_earn: 0
+    cooldown_expiration: 1769025084712
+    charges: 0.0
+  fire|4:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  disintegrate:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  rarify:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  levitate|6:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  earth:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow_bomb:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  growth:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrowrain:
+    cast_count: 3
+    last_cast: 1768588856298
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  collapse:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  blink|6:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+wands:
+  wand:
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_HOE
+      damage: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §3Wand
+        lore:
+        - §6Wizard §rMagic Wand
+        - §3§oBound to [Owner]Toast_RYNO
+        - Knows 172 Spells
+        - '§eMana: 200→§f(§b200200§f)'
+        - '§eMana Regeneration: 35→§f(§b35035§f)§d/s'
+        - §8------------------------
+        - §b• §f§fSwing §7(§a§r §7Left-Click§r §7) §7to cast §6Cluster Bomb
+        - §b• §f§fInteract §7(§a§r §7Right-Click§r §7) §7to open the spell
+        - §7 inventory
+        - §b• §f§eChange controls using an §benchant table
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        Unbreakable: true
+        internal: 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
+    wand:
+      template: wand
+      owner: '[Owner]Toast_RYNO'
+      active_spell: cluster
+      effect_color: 1dea6bd94dcb,64d01c6c1cc5,4fd25620f3eb
+      owner_id: defcf349-6061-3bdf-8378-c8b213debf79
+      icon: wood_hoe:1
+      version: 6
+      spell_inventory:
+        mob: 0
+        cluster: 1
+        sparkle: 2
+        flare: 49
+        invincible: 4
+        rocket: 5
+        bring: 6
+        cure: 7
+        commandspell: 8
+        tracking: 9
+        gills: 10
+        reflect: 11
+        music: 12
+        pollinate: 13
+        projector: 14
+        frost: 15
+        lockpick: 16
+        weather: 17
+        fire: 18
+        farm: 19
+        homing: 20
+        silence: 21
+        portal: 22
+        throwsword: 23
+        lightning: 24
+        phase: 25
+        rubberize: 26
+        rolldice: 27
+        grow: 28
+        shrink: 29
+        tendril: 30
+        kamikaze: 31
+        night: 3
+        chop: 33
+        mount: 34
+        toss: 35
+        push: 36
+        horse: 37
+        tamepet: 38
+        shuriken: 39
+        curse: 40
+        sticky: 41
+        lift: 42
+        reset: 43
+        force: 44
+        blessing: 45
+        sponge: 46
+        damage: 47
+        petrify: 51
+        vengeance: 52
+        anvil: 53
+        boomstown: 54
+        hookshot: 55
+        arrow_fire: 56
+        disposal: 57
+        dragonball: 58
+        recall_death: 59
+        nuke: 60
+        walls: 61
+        goto: 62
+        bubble: 63
+        stream: 64
+        kindletron_smash: 65
+        recall: 66
+        fireball: 67
+        mine: 68
+        sweep: 69
+        tornado: 70
+        poison: 71
+        wolf: 72
+        fury: 73
+        counterspell: 74
+        railgun: 78
+        meteor: 79
+        torch: 80
+        superkill: 81
+        familiar: 82
+        kill: 83
+        gatling: 84
+        blast: 85
+        peek: 86
+        monster: 87
+        boomerang: 88
+        piggyback: 89
+        pull: 90
+        torture: 91
+        phasebackup: 92
+        cloak: 93
+        glide: 94
+        grab: 95
+        soulburn: 96
+        arrow: 97
+        smite: 98
+        gasp: 99
+        entangle: 100
+        arrow_ice: 101
+        fling: 105
+        flashbang: 106
+        bomb: 107
+        secure: 108
+        stun: 109
+        whip: 110
+        extinguish: 111
+        cage: 112
+        sunstrike: 113
+        neutron: 114
+        eat_food: 115
+        arrow_blink: 116
+        missile: 117
+        hat: 118
+        tag: 119
+        arrow_grapple: 120
+        workbench: 121
+        aqualung: 122
+        vanish: 123
+        day: 124
+        grenade: 125
+        levitate: 126
+        backflip: 127
+        capture: 128
+        earthquake: 132
+        gather: 133
+        admission: 134
+        disarm: 135
+        feed: 136
+        blob: 137
+        shell: 138
+        base_passive: 139
+        chainlightning: 140
+        dash: 141
+        airscooter: 142
+        tent: 143
+        blind: 144
+        boon: 145
+        critical: 146
+        boom: 147
+        volley: 148
+        emp: 149
+        blink: 150
+        sandblast: 151
+        platform: 152
+        wave: 153
+        harden: 154
+        superheal: 155
+        lava: 159
+        wound: 160
+        laser: 161
+        icbm: 162
+        flamethrower: 163
+        cat: 164
+        heal: 165
+        airstrike: 166
+        singularity: 167
+        arrow_light: 168
+        ghast: 169
+        breach: 170
+        disintegrate: 171
+        holylight: 172
+        masterattack: 173
+        rarify: 174
+        arrow_poison: 175
+        tame: 176
+        arrow_shock: 177
+        arrow_regular: 178
+        earth: 179
+        arrow_bomb: 180
+        growth: 181
+        arrowrain: 182
+        grant: 186
+        wither: 187
+        collapse: 188
+        stash: 189
+      hotbar_inventory_count: 3
+  magicbow:
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: BOW
+      damage: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §3Magic Bow
+        lore:
+        - §6Archer §rMagic Bow
+        - §3§oBound to [Owner]higgers
+        - Knows 2 Spells
+        - §8------------------------
+        - §b• §f§fDrop §7(§a§r §7Q§r §7) §7to open the spell inventory
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAFWPy26DMBBFL4K0Fulj1y/IFqmEKiH9iX5AVSE/BscqsS1jQP37OmRRdTaj0dWZM1MCGYpvIp+VKBZuFQOLdPEDjwR24dpI4RaGjVssBTx9flz719loTWFkeOAympm60dMwpCkEt3TemdHZtGmFOqOwU9TLvnk7VYfXQ101QvVV2xzbSrZiXzeKRH88MRRGOotNMr7XOQrPNSFVjvs52UzKgLsSz6utM3YmG134yfF4EwfS08DDjfl3DK6P5ng5uyh4+EM76SYb1zTDdrIqOO+5GCjDLxa9R44cAQAA
+    wand:
+      template: magicbow
+      owner: '[Owner]higgers'
+      active_spell: arrow_poison
+      owner_id: defcf349-6061-3bdf-8378-c8b213debf79
+      icon: bow:1
+      page: 0
+      version: 6
+      spell_inventory:
+        arrow_regular: 0
+        arrow_poison: 1
+      hotbar_inventory_count: 1
+  gauntlet:
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_HOE
+      damage: 43
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §3Infinity Gauntlet
+        lore:
+        - §o§aHarness all of the powers of the Universe
+        - §3§oBound to [Owner]higgers
+        - §6Cooldown Reduction X
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAD2QzU7CQBDHp6HUFqMm9QU8cMWIJVA8QSIHE5EDwYsxZNudlg3t7tpObeIT+BTe9eBLePQNfBq3+DGXmcx/Pn4zHQAL7C2itjpg10xyF1zCXGeMENyUVZIyJBfaqpZYwOHdovH3G5GmWJQO+LFSGTfiukBexSSUnHw8Q2Nm0q5pLTh0OSZxEgzGveHZsN8LIp70wmAU9uIwOu8HHKNkNLagHalKcssFW8RKwn6tFF9vFF4MAg+cUmOWlS40zB2tagNASmIL9h5NaDYbxQEP/ClRIaKKcK64SIQRO02TDe5qdXU5VyVp/4teb2fCBq9JXSMr6f0lfNOfR08OONPccNCkC7+H2MtMEbg5E3Kz+9HB/4obliMcp2gOFfEpI2LxdqkReQu8hcaC0Q9YM2VX688eKqFzlHTyhwfwDfabJF2IAQAA
+    wand:
+      template: gauntlet
+      owner: '[Owner]higgers'
+      cooldown_reduction: 10000.0
+      owner_id: defcf349-6061-3bdf-8378-c8b213debf79
+      bound: true
+      icon: wood_hoe:43
+      spells:
+      - powerstone
+      version: 6
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+preferred_resource_pack: vanilla
+data:
+  sp: 9999.0
+  wand_appearances:
+    magma: true
+    glow: true
+    moon: true
+    orb: true
+    spire: true
+    green: true
+    claw: true
+  wand_colors:
+    red: true
+    black: true
+properties:
+  version: 6
+shown_help: true
+classes:
+  caster:
+    spells:
+    - mob
+    - cluster
+    - sparkle
+    - flare
+    - invincible
+    - rocket
+    - bring
+    - cure
+    - commandspell
+    - tracking
+    - gills
+    - reflect
+    - music
+    - pollinate
+    - projector
+    - frost
+    - lockpick
+    - weather
+    - fire
+    - farm
+    - homing
+    - silence
+    - portal
+    - throwsword
+    - lightning
+    - phase
+    - rubberize
+    - rolldice
+    - grow
+    - shrink
+    - tendril
+    - kamikaze
+    - night
+    - chop
+    - mount
+    - toss
+    - push
+    - horse
+    - tamepet
+    - shuriken
+    - curse
+    - sticky
+    - lift
+    - reset
+    - force
+    - blessing
+    - sponge
+    - damage
+    - petrify
+    - vengeance
+    - anvil
+    - boomstown
+    - hookshot
+    - arrow_fire
+    - disposal
+    - dragonball
+    - recall_death
+    - nuke
+    - walls
+    - goto
+    - bubble
+    - stream
+    - kindletron_smash
+    - recall
+    - fireball
+    - mine
+    - sweep
+    - tornado
+    - poison
+    - wolf
+    - fury
+    - counterspell
+    - railgun
+    - meteor
+    - torch
+    - superkill
+    - familiar
+    - kill
+    - gatling
+    - blast
+    - peek
+    - monster
+    - boomerang
+    - piggyback
+    - pull
+    - torture
+    - phasebackup
+    - cloak
+    - glide
+    - grab
+    - soulburn
+    - arrow
+    - smite
+    - gasp
+    - entangle
+    - arrow_ice
+    - fling
+    - flashbang
+    - bomb
+    - secure
+    - stun
+    - whip
+    - extinguish
+    - cage
+    - sunstrike
+    - neutron
+    - eat_food
+    - arrow_blink
+    - missile
+    - hat
+    - tag
+    - arrow_grapple
+    - workbench
+    - aqualung
+    - vanish
+    - day
+    - grenade
+    - levitate
+    - backflip
+    - capture
+    - earthquake
+    - gather
+    - admission
+    - disarm
+    - feed
+    - blob
+    - shell
+    - base_passive
+    - chainlightning
+    - dash
+    - airscooter
+    - tent
+    - blind
+    - boon
+    - critical
+    - boom
+    - volley
+    - emp
+    - blink
+    - sandblast
+    - platform
+    - wave
+    - harden
+    - superheal
+    - lava
+    - wound
+    - laser
+    - icbm
+    - flamethrower
+    - cat
+    - heal
+    - airstrike
+    - singularity
+    - arrow_light
+    - ghast
+    - breach
+    - disintegrate
+    - holylight
+    - masterattack
+    - rarify
+    - arrow_poison
+    - tame
+    - arrow_shock
+    - arrow_regular
+    - earth
+    - arrow_bomb
+    - growth
+    - arrowrain
+    - grant
+    - wither
+    - collapse
+    - stash
+    spell_levels:
+      mob: 3
+      cluster: 4
+      flare: 3
+      cure: 5
+      tracking: 5
+      reflect: 5
+      frost: 4
+      fire: 4
+      homing: 4
+      silence: 3
+      lightning: 3
+      chop: 3
+      push: 4
+      shuriken: 3
+      curse: 2
+      sticky: 3
+      petrify: 3
+      vengeance: 3
+      nuke: 2
+      bubble: 2
+      stream: 3
+      recall: 5
+      fireball: 4
+      mine: 6
+      tornado: 2
+      poison: 3
+      fury: 3
+      counterspell: 2
+      railgun: 3
+      meteor: 2
+      torch: 4
+      kill: 3
+      gatling: 2
+      blast: 4
+      peek: 4
+      monster: 3
+      torture: 3
+      soulburn: 4
+      arrow: 6
+      smite: 3
+      fling: 4
+      bomb: 4
+      secure: 2
+      stun: 3
+      sunstrike: 3
+      neutron: 2
+      missile: 5
+      hat: 3
+      workbench: 4
+      grenade: 2
+      levitate: 6
+      admission: 2
+      disarm: 3
+      blob: 4
+      shell: 4
+      chainlightning: 3
+      blind: 3
+      boon: 4
+      critical: 3
+      boom: 2
+      blink: 6
+      sandblast: 2
+      platform: 4
+      wave: 2
+      harden: 5
+      lava: 4
+      wound: 3
+      laser: 3
+      flamethrower: 4
+      heal: 3
+      singularity: 2
+      breach: 3
+      growth: 4
+      arrowrain: 2
+      wither: 3
+      collapse: 2
+  mage:
+    effect_color: 950e1da977b8,bf23a1a898e1,a8c3b79f49ab
+    mana_timestamp: 1769630057805
+    mana: 200200.0
+    path: master
+    mana_max: 1000.0
+    mana_max_boost: 1000.0
+    mana_regeneration: 1000.0
+    mana_regeneration_boost: 1000.0
+  archer_mage: {}
+transient_modifiers: {}
+active_class: mage
+health: 20.0

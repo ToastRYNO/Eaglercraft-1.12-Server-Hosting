@@ -1,0 +1,60 @@
+WHIP:
+  material: LEASH
+  name: §0Nigga Slaya
+  attack-damage: 0.01
+  enchants:
+    KNOCKBACK: 100
+  advanced-craft:
+    '4':
+      material: AIR
+      durability: 0
+      amount: 1
+      name: ''
+    '0':
+      material: LEATHER
+      amount: 1
+      durability: 0
+      name: ''
+    '1':
+      material: STRING
+      amount: 1
+      durability: 0
+      name: ''
+    '2':
+      material: STRING
+      amount: 1
+      durability: 0
+      name: ''
+    '5':
+      material: STRING
+      amount: 1
+      durability: 0
+      name: ''
+    '8':
+      material: STRING
+      amount: 1
+      durability: 0
+      name: ''
+    '7':
+      material: STRING
+      amount: 1
+      durability: 0
+      name: ''
+    '6':
+      material: STRING
+      amount: 1
+      durability: 0
+      name: ''
+    '3':
+      material: STRING
+      amount: 1
+      durability: 0
+      name: ''
+  disable-enchanting: true
+  ability:
+    ability1:
+      type: SHOCKWAVE
+      mode: LEFT_CLICK
+      cooldown: 0.0
+      knock-up: 3.0
+      length: 100.0

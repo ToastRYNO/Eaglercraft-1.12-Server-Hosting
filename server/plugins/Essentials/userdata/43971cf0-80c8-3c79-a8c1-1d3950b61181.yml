@@ -1,0 +1,63 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1769629336200
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769629467464
+  login: 1769628265141
+money: '0'
+last-account-name: unbustablenut
+lastlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: 287.5
+  y: 73.0
+  z: 572.5
+  yaw: 276.450927734375
+  pitch: 37.05001449584961
+logoutlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: 235.5651350507649
+  y: 37.0
+  z: 56.945900261206916
+  yaw: -241.95057678222656
+  pitch: 53.69999313354492
+homes:
+  h:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 287.3879028393096
+    y: 73.0
+    z: 572.5736784839644
+    yaw: 278.40093994140625
+    pitch: 43.6500129699707
+  s:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 228.62926668307313
+    y: 81.0
+    z: 88.61729187709224
+    yaw: -133.20042419433594
+    pitch: 37.649986267089844
+  r:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 247.00379636589787
+    y: 39.0
+    z: 64.94625666195358
+    yaw: 139.49978637695312
+    pitch: 45.29993438720703

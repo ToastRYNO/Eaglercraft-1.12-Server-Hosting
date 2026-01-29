@@ -1,0 +1,76 @@
+NATURES_GIFT:
+  material: SAPLING
+  disable-interaction: true
+  name: '&9Magical Catalyst'
+  lore:
+  - '&7No one knows where it was'
+  - '&7found. Hold it in your hands'
+  - '&7to &bdouble &7your regeneration!'
+  magic-damage: 10=20
+  required-level: 4.0
+  required-class:
+  - Wizard
+  - Paladin
+  hide-enchants: true
+  enchants:
+    durability: 1
+  regeneration: 90.0=110.0
+WARRIOR_AMULET:
+  material: INK_SACK
+  durability: 8.0
+  name: '&fWarrior Amulet'
+  disable-crafting: true
+  hide-enchants: true
+  enchants:
+    durability: 1
+  damage-reduction: 5.0
+  regeneration: 8.0
+FORGOTTEN_IDOL:
+  material: GOLD_NUGGET
+  enchants:
+    DURABILITY: 1
+  hide-enchants: true
+  name: '&eForgotten Idol'
+  weapon-damage: 30.0=40.0
+HEALTH_CHARM:
+  material: DOUBLE_PLANT
+  name: §cHealth Charm
+  max-health: 10.0
+  advanced-craft:
+    '6':
+      type: MATERIAL
+      id: REFINED_BLAZEPOWDER
+      amount: 1
+    '7':
+      type: MATERIAL
+      id: REFINED_BLAZEPOWDER
+      amount: 1
+    '8':
+      type: MATERIAL
+      id: REFINED_BLAZEPOWDER
+      amount: 1
+    '5':
+      type: MATERIAL
+      id: REFINED_BLAZEPOWDER
+      amount: 1
+    '2':
+      type: MATERIAL
+      id: REFINED_BLAZEPOWDER
+      amount: 1
+    '1':
+      type: MATERIAL
+      id: REFINED_BLAZEPOWDER
+      amount: 1
+    '0':
+      type: MATERIAL
+      id: REFINED_BLAZEPOWDER
+      amount: 1
+    '3':
+      type: MATERIAL
+      id: REFINED_BLAZEPOWDER
+      amount: 1
+    '4':
+      material: EYE_OF_ENDER
+      amount: 1
+      durability: 0
+      name: ''

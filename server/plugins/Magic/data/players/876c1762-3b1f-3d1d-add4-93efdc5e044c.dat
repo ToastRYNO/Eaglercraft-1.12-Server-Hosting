@@ -1,0 +1,205 @@
+id: 876c1762-3b1f-3d1d-add4-93efdc5e044c
+name: Koivi_25
+created: 1768497763277
+updated: 1769626037823
+last_cast: 1769458327271
+cooldown_expiration: 0
+last_death_location: 251.36865566969908,71.0,68.40965546863612,world,-173.40112,-33.449993
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 1
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells:
+  flare:
+    cast_count: 3
+    last_cast: 1768595852284
+    last_earn: 1768595659130
+    cooldown_expiration: 0
+    charges: 0.0
+  boon:
+    cast_count: 40
+    last_cast: 1769104487901
+    last_earn: 1769104487902
+    cooldown_expiration: 1769104493901
+    charges: 0.0
+  poison:
+    cast_count: 2
+    last_cast: 1768594039820
+    last_earn: 1768594041822
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow:
+    cast_count: 0
+    last_cast: 1769105564921
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  boon|2:
+    cast_count: 49
+    last_cast: 1769106964821
+    last_earn: 1769106951471
+    cooldown_expiration: 0
+    charges: 0.0
+  appearanceshop:
+    cast_count: 0
+    last_cast: 1768848565471
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  upgrades:
+    cast_count: 4
+    last_cast: 1768593379129
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  spellshop:
+    cast_count: 0
+    last_cast: 1768848431015
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  effectshop:
+    cast_count: 1
+    last_cast: 1769021248575
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  cloak:
+    cast_count: 29
+    last_cast: 1769106984728
+    last_earn: 1769106976675
+    cooldown_expiration: 0
+    charges: 0.0
+  missile:
+    cast_count: 30
+    last_cast: 1768588695378
+    last_earn: 1768588695377
+    cooldown_expiration: 1768588696378
+    charges: 0.0
+  colorshop:
+    cast_count: 0
+    last_cast: 1769021240577
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  progressmenu:
+    cast_count: 21
+    last_cast: 1769021245974
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  aqualung:
+    cast_count: 1
+    last_cast: 1769458327271
+    last_earn: 0
+    cooldown_expiration: 1769458387271
+    charges: 0.0
+  missile|2:
+    cast_count: 50
+    last_cast: 1769018851050
+    last_earn: 1769018848246
+    cooldown_expiration: 1769018852050
+    charges: 0.0
+  collapse:
+    cast_count: 6
+    last_cast: 1769107352519
+    last_earn: 1769107341978
+    cooldown_expiration: 0
+    charges: 0.0
+  missile|3:
+    cast_count: 37
+    last_cast: 1769107366120
+    last_earn: 1769107361426
+    cooldown_expiration: 0
+    charges: 0.0
+wands:
+  wand:
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_HOE
+      damage: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §3Wand
+        lore:
+        - §7Beginner §rMagic Wand
+        - §3§oBound to Koivi_25
+        - Knows 8 Spells
+        - '§eMana: 50'
+        - '§eMana Regeneration: 5/s'
+        - §8------------------------
+        - §b• §f§fSwing §7(§a§r §7Left-Click§r §7) §7to cast §6Magic Missile
+        - §b• §f§fInteract §7(§a§r §7Right-Click§r §7) §7to open the spell
+        - §7 inventory
+        - §b• §f§eChange controls using an §benchant table
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAEVSz2/TMBj9QtIuDRuThsQZoQkuK2qatNl2YhIc0Bgcpl2JHPtLa9WxPcdpxZ3/jsv+BU6IAxcOnLHTbvPp+/H83tOzE4AAohWiDhKINkSyGGKLjRbE4v1goDYSDcSXiq95OZ3FcIh1jdSWmhjLqUAAd61HlZzB8Wkxp2kxn46zKq3HGUvZmDCWj88yrBmd4STPaQwRp0pCslGKlUuF52kIw6WyFTHgTgh7azQtdxCAYQKHrUYhSi7XKK0y30IY1IIYJw1PQogq1QMHjkMr3vZN4DBUKLJydeRqYoza7Lgb3rbcG4cwhJjcdkR0cuHaV66lSgiiW78dOvCLratH7ZKqTlqvEMM+oZavseztPfAmsLeNqHXB9Aifpw/72S66qqsqga0Lbn83carKwOuzlNaYn2azLJ2c5G5X00nO0sn0ZFYVdZrl82leFCEcoKRLIu2jGReDJgsv44WedpIZpTVxMsEIji6sNbzqLF4pxmvusk08LoL45ubj+yvV2h/8759fvy//RTDyo09IWvv9p7r7yoM3QxheNF7o3XHP73xH10JZiBvC5bL/JwcPEp9Jg/B8ge5DcPqWWEvo6lojshBGXzQaYrfv6ll67NGH247rxsX78t4ewH+QiB/KnQIAAA==
+    wand:
+      template: wand
+      owner: Koivi_25
+      effect_particle: ''
+      owner_id: 876c1762-3b1f-3d1d-add4-93efdc5e044c
+      icon: wood_hoe:1
+      hotbar: 0
+      version: 6
+      spell_inventory:
+        flare: 2
+        boon: 5
+        poison: 1
+        cloak: 4
+        arrow: 0
+        missile: 3
+        aqualung: 34
+        collapse: 6
+      hotbar_inventory_count: 1
+      active_spell: missile
+      effects:
+        activate: ''
+      effect_bubbles: false
+      effect_color: 91cfe4835310,4efffc04d102,5b7f13462477
+      enchant_count: 1
+      page: 0
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data:
+  sp: 275.0
+properties:
+  version: 6
+classes:
+  caster:
+    spells:
+    - flare
+    - boon
+    - poison
+    - cloak
+    - arrow
+    - missile
+    - aqualung
+    - collapse
+    spell_levels:
+      missile: 3
+      boon: 2
+  mage:
+    effect_color: 957aa378ece5,da9d2a6a6941,e53b67c75837
+    mana_timestamp: 1769626037723
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 13.649199485778809

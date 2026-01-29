@@ -1,0 +1,6 @@
+uuid: 870aba93-40e8-48b3-89c5-32ece00d6630
+skin: http://textures.minecraft.net/texture/86c27b013f1bf3344869e81e5c610027bc45ec5b79514fdc96e01df1b7e3a387
+profile: '{  "id" : "870aba9340e848b389c532ece00d6630",  "name" : "MHF_Slime",  "properties"
+  : [ {    "name" : "textures",    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc2ODI1NjgyMjYwMiwKICAicHJvZmlsZUlkIiA6ICI4NzBhYmE5MzQwZTg0OGIzODljNTMyZWNlMDBkNjYzMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfU2xpbWUiLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODZjMjdiMDEzZjFiZjMzNDQ4NjllODFlNWM2MTAwMjdiYzQ1ZWM1Yjc5NTE0ZmRjOTZlMDFkZjFiN2UzYTM4NyIKICAgIH0KICB9Cn0="  }
+  ],  "profileActions" : [ ]}'
+name: MHF_Slime

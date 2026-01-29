@@ -1,0 +1,55 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1769629974964
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769629995746
+  login: 1769628235501
+money: '0'
+last-account-name: ZeeMeky
+lastlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: 279.0396063509399
+  y: 81.0
+  z: -5.177026883516884
+  yaw: 87.14997863769531
+  pitch: 14.250021934509277
+logoutlocation:
+  world: dc1a576a-481a-458a-a883-36dfb09b95d7
+  world-name: arena
+  x: -810.6208863260126
+  y: 21.0
+  z: 88.77067809816921
+  yaw: 55.950416564941406
+  pitch: 18.750009536743164
+homes:
+  home:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 13027.814069873972
+    y: 66.0625
+    z: -14784.171317883869
+    yaw: 55.05253982543945
+    pitch: 12.90011215209961
+  a:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: -2090.173928744099
+    y: 34.0
+    z: 509.1237829102661
+    yaw: -0.60052490234375
+    pitch: 14.850051879882812

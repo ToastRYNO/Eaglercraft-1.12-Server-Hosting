@@ -1,0 +1,6 @@
+uuid: e47d9062-311b-46f2-a7ff-0d5559768eb5
+skin: http://textures.minecraft.net/texture/1f643fddeda53bd238de6f5cbaac65def0bab95242c67d34012d775ce01ca93
+profile: '{  "id" : "e47d9062311b46f2a7ff0d5559768eb5",  "name" : "MHF_Husk",  "properties"
+  : [ {    "name" : "textures",    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc2ODI1NjY4OTM5NywKICAicHJvZmlsZUlkIiA6ICJlNDdkOTA2MjMxMWI0NmYyYTdmZjBkNTU1OTc2OGViNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfSHVzayIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xZjY0M2ZkZGVkYTUzYmQyMzhkZTZmNWNiYWFjNjVkZWYwYmFiOTUyNDJjNjdkMzQwMTJkNzc1Y2UwMWNhOTMiCiAgICB9CiAgfQp9"  }
+  ],  "profileActions" : [ ]}'
+name: MHF_Husk

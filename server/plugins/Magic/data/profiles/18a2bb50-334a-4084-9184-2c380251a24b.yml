@@ -1,0 +1,6 @@
+uuid: 18a2bb50-334a-4084-9184-2c380251a24b
+skin: http://textures.minecraft.net/texture/916d167c5744ed14ebc02f447f32614059362b7d2ecb808ff06165d2c343bef2
+profile: '{  "id" : "18a2bb50334a408491842c380251a24b",  "name" : "MHF_PigZombie",  "properties"
+  : [ {    "name" : "textures",    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc2ODMxNjAxMzAxMywKICAicHJvZmlsZUlkIiA6ICIxOGEyYmI1MDMzNGE0MDg0OTE4NDJjMzgwMjUxYTI0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfUGlnWm9tYmllIiwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzkxNmQxNjdjNTc0NGVkMTRlYmMwMmY0NDdmMzI2MTQwNTkzNjJiN2QyZWNiODA4ZmYwNjE2NWQyYzM0M2JlZjIiCiAgICB9CiAgfQp9"  }
+  ],  "profileActions" : [ ]}'
+name: MHF_PigZombie

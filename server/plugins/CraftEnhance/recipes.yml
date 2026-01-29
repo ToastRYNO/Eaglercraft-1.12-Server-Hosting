@@ -1,0 +1,118 @@
+recipe1:
+  ==: com.dutchjelly.craftenhance.crafthandling.recipes.WBRecipe
+  result: null
+  oncraftcommand: null
+  hidden: false
+  matchtype: MATCH_META
+  recipe:
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  permission: null
+  page: -1
+  slot: -1
+  result_slot: 9
+  category: default
+  shapeless: false
+recipe3:
+  ==: com.dutchjelly.craftenhance.crafthandling.recipes.WBRecipe
+  result: null
+  oncraftcommand: null
+  hidden: false
+  matchtype: MATCH_META
+  recipe:
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  permission: null
+  page: -1
+  slot: -1
+  result_slot: 9
+  category: default
+  shapeless: false
+recipe2:
+  ==: com.dutchjelly.craftenhance.crafthandling.recipes.WBRecipe
+  result: null
+  oncraftcommand: null
+  hidden: false
+  matchtype: MATCH_META
+  recipe:
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  - null
+  permission: null
+  page: -1
+  slot: -1
+  result_slot: 9
+  category: default
+  shapeless: false
+recipe4:
+  ==: com.dutchjelly.craftenhance.crafthandling.recipes.FurnaceRecipe
+  result: null
+  duration: 160
+  oncraftcommand: null
+  hidden: false
+  matchtype: MATCH_META
+  recipe:
+  - null
+  permission: null
+  page: -1
+  slot: -1
+  result_slot: 1
+  category: furnace
+  exp: 0.0
+recipe5:
+  ==: com.dutchjelly.craftenhance.crafthandling.recipes.FurnaceRecipe
+  result: null
+  duration: 160
+  oncraftcommand: null
+  hidden: false
+  matchtype: MATCH_NAME
+  recipe:
+  - null
+  permission: null
+  page: -1
+  slot: -1
+  result_slot: 1
+  category: furnace
+  exp: 0.0
+recipe6:
+  ==: com.dutchjelly.craftenhance.crafthandling.recipes.WBRecipe
+  result: BLAZE_POWDER
+  oncraftcommand: null
+  hidden: false
+  matchtype: MATCH_META
+  recipe:
+  - null
+  - null
+  - null
+  - null
+  - BLAZE_ROD
+  - null
+  - null
+  - null
+  - null
+  permission: null
+  page: -1
+  slot: -1
+  result_slot: 9
+  category: default
+  shapeless: true

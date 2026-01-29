@@ -1,0 +1,78 @@
+id: 97b60392-aac2-3a84-b79f-1e323e6f4fe0
+name: G_Butter
+created: 1768320940200
+updated: 1769631073411
+last_cast: 1769024682617
+cooldown_expiration: 0
+last_death_location: ''
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 1
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells:
+  missile:
+    cast_count: 0
+    last_cast: 1769024682618
+    last_earn: 0
+    cooldown_expiration: 1769024683618
+    charges: 0.0
+wands:
+  wand:
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_HOE
+      damage: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §3Wand
+        lore:
+        - §7Beginner §rMagic Wand
+        - §3§oBound to G_Butter
+        - §bFire a bolt of pure magic
+        - '§eCooldown: §6One second'
+        - '§7§9Range: §624 §9meters'
+        - §7Lasts for 10 seconds
+        - §eConsumes 15 §3MP
+        - §2Earns up to §620 §bSP
+        - '§eMana: 50'
+        - '§eMana Regeneration: 5→§f(§b4§f)§d/s'
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAD2QO07DQBCGx8IEJ0ATLkARUcUofmDHVISngggUUWprvZ4lq9hesxmTmoKeC3AHehqOwIkQjlGY8tenf76ZDoAB5gKxNDpgrliRWmAR5mXGCDfBtloVqMG6ic8rItQW7KEQyCnmKlMajlLhOv7QSU5YwvueCMJBhEEofK/vR+7QT4SLrsvq5qYolin0ojAJBl7k2oxx1/bY0LeTMBK2g57rYSB8gQMLTMlVAZ2VUmk8V3jqbMHOM+qlrFOAVu2+WxWpVmXJkgyNNnRHRFomFeFEpVLImu3UpGGCNZuNLydqSV+fPH77vv0wob2O7pAt6X3883Lxeq1b0BrlqirorAfN1ArTTBFYOZPFvPnG/v+Ke5YjHDxifZPkx4yI8cW0REy3oP1Qomb057luadju1VMlyxwLOtzoAfwCQLjrfoMBAAA=
+    wand:
+      template: wand
+      owner: G_Butter
+      effect_color: df21481b5abc,3f6709e67f43,49284bf2e22a
+      owner_id: 97b60392-aac2-3a84-b79f-1e323e6f4fe0
+      icon: wood_hoe:1
+      version: 6
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data: {}
+properties:
+  version: 6
+classes:
+  caster: {}
+  mage:
+    effect_color: 2e13e5d0a225,7d2d2973255d,7e36b3afb351
+    mana_timestamp: 1769631073411
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 20.0

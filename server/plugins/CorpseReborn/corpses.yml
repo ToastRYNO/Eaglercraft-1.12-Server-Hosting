@@ -1,0 +1,1003 @@
+VERSION: v1_12_R1
+amount-of-corpses: 30
+'0':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: -21647.427633938223
+    y: 56.0
+    z: 2166.8118452040317
+    pitch: -1.0500827
+    yaw: 12.652994
+  name: Helti_35
+  skin: '[]'
+  rotation: 0
+  slot: 5
+  inventory:
+    '18':
+      ==: org.bukkit.inventory.ItemStack
+      type: DIRT
+      amount: 4
+    '22':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 5
+      amount: 15
+    '24':
+      ==: org.bukkit.inventory.ItemStack
+      type: STICK
+      amount: 2
+    '28':
+      ==: org.bukkit.inventory.ItemStack
+      type: BOW
+      damage: 183
+    '29':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 58
+    '30':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 1
+      amount: 5
+    '31':
+      ==: org.bukkit.inventory.ItemStack
+      type: ROTTEN_FLESH
+      amount: 21
+    '32':
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLD_NUGGET
+      amount: 2
+    '33':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      damage: 2
+      amount: 18
+    '34':
+      ==: org.bukkit.inventory.ItemStack
+      type: MAGMA
+    '35':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 3
+      amount: 2
+    '39':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHERRACK
+      amount: 64
+    '51':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 64
+'1':
+  location:
+    ==: org.bukkit.Location
+    world: world_nether
+    x: -75.69999998807906
+    y: 93.0
+    z: 346.72874221341283
+    pitch: 59.400105
+    yaw: 60.120426
+  name: unbustablenut
+  skin: '[]'
+  rotation: 1
+  slot: 8
+  inventory:
+    '50':
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLD_BARDING
+    '51':
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLD_BARDING
+    '52':
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLD_BARDING
+    '53':
+      ==: org.bukkit.inventory.ItemStack
+      type: FLINT_AND_STEEL
+'2':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: -466.8424751460868
+    y: 79.0
+    z: 521.7273650089854
+    pitch: 31.828337
+    yaw: 20.538166
+  name: Why_So_Dark
+  skin: '[]'
+  rotation: 0
+  slot: 6
+  inventory:
+    '0':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 17
+    '18':
+      ==: org.bukkit.inventory.ItemStack
+      type: OBSIDIAN
+      amount: 6
+    '19':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHERRACK
+      amount: 63
+    '20':
+      ==: org.bukkit.inventory.ItemStack
+      type: STICK
+      amount: 4
+    '27':
+      ==: org.bukkit.inventory.ItemStack
+      type: BOW
+      damage: 376
+    '28':
+      ==: org.bukkit.inventory.ItemStack
+      type: ARROW
+      amount: 33
+    '31':
+      ==: org.bukkit.inventory.ItemStack
+      type: MOSSY_COBBLESTONE
+      amount: 12
+    '32':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHERRACK
+      amount: 58
+    '42':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 1
+      amount: 9
+    '53':
+      ==: org.bukkit.inventory.ItemStack
+      type: WORKBENCH
+      amount: 6
+'3':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: -21654.294013557028
+    y: 67.0
+    z: 2207.617837204017
+    pitch: 33.3
+    yaw: -168.25
+  name: Helti_35
+  skin: '[]'
+  rotation: 2
+  slot: 8
+  inventory:
+    '20':
+      ==: org.bukkit.inventory.ItemStack
+      type: SMOOTH_STAIRS
+      amount: 24
+    '45':
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLD_NUGGET
+    '46':
+      ==: org.bukkit.inventory.ItemStack
+      type: BONE
+      amount: 14
+    '48':
+      ==: org.bukkit.inventory.ItemStack
+      type: LOG
+      amount: 13
+'4':
+  location:
+    ==: org.bukkit.Location
+    world: arena
+    x: 4999979.286523071
+    y: 4.0
+    z: 5000007.38818422
+    pitch: 82.20003
+    yaw: -7.650879
+  name: Toast_RYNO
+  skin: '[]'
+  rotation: 0
+  slot: 0
+'5':
+  location:
+    ==: org.bukkit.Location
+    world: arena
+    x: 5000036.455249035
+    y: 4.0
+    z: 4999950.4387913095
+    pitch: -5.5499983
+    yaw: 49.048965
+  name: Toast_RYNO
+  skin: '[]'
+  rotation: 1
+  slot: 1
+  inventory:
+    '45':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_AXE
+'6':
+  location:
+    ==: org.bukkit.Location
+    world: arena
+    x: -763.5940348327116
+    y: -227.4573523903132
+    z: 67.61242221883494
+    pitch: 90.0
+    yaw: 46.19999
+  name: Toast_RYNO
+  skin: '[]'
+  rotation: 1
+  slot: 0
+'7':
+  location:
+    ==: org.bukkit.Location
+    world: arena
+    x: -766.7319382325318
+    y: 4.0
+    z: 69.80490025778991
+    pitch: 47.550037
+    yaw: -46.49984
+  name: Toast_RYNO
+  skin: '[]'
+  rotation: 3
+  slot: 0
+  inventory:
+    '45':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_AXE
+'8':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 326.1178150491811
+    y: 65.0
+    z: 214.08777599215304
+    pitch: 70.05008
+    yaw: 28.949097
+  name: Helti_35
+  skin: '[]'
+  rotation: 0
+  slot: 0
+  inventory:
+    '45':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_SWORD
+      damage: 1
+    '46':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_SPADE
+    '47':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_PICKAXE
+      damage: 25
+    '48':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_AXE
+      damage: 27
+    '49':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOL
+    '50':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 6
+    '51':
+      ==: org.bukkit.inventory.ItemStack
+      type: COAL
+      amount: 19
+    '52':
+      ==: org.bukkit.inventory.ItemStack
+      type: MUTTON
+      amount: 3
+    '53':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      amount: 40
+'9':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 262.39546776289666
+    y: 74.0
+    z: 31.469484008533357
+    pitch: 29.249983
+    yaw: -157.79994
+  name: Helti_35
+  skin: '[]'
+  rotation: 2
+  slot: 0
+  inventory:
+    '45':
+      ==: org.bukkit.inventory.ItemStack
+      type: DIRT
+      amount: 18
+'10':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 356.69999998807907
+    y: 66.0
+    z: -250.77434811632656
+    pitch: 82.65001
+    yaw: 114.898315
+  name: GButterFan_67
+  skin: '[]'
+  rotation: 1
+  slot: 3
+  inventory:
+    '45':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_SWORD
+    '46':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_SPADE
+    '47':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_PICKAXE
+      damage: 26
+    '48':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_AXE
+      damage: 93
+'11':
+  location:
+    ==: org.bukkit.Location
+    world: world_nether
+    x: 267.699999988079
+    y: 67.0
+    z: -150.69999998807899
+    pitch: 76.79999
+    yaw: -73.19147
+  name: unbustablenut
+  skin: '[]'
+  rotation: 3
+  slot: 5
+  inventory:
+    '19':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      amount: 16
+    '20':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      damage: 1
+    '22':
+      ==: org.bukkit.inventory.ItemStack
+      type: STICK
+      amount: 2
+    '24':
+      ==: org.bukkit.inventory.ItemStack
+      type: BONE
+      amount: 2
+    '26':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 3
+    '27':
+      ==: org.bukkit.inventory.ItemStack
+      type: STRING
+      amount: 5
+    '28':
+      ==: org.bukkit.inventory.ItemStack
+      type: SPIDER_EYE
+      amount: 2
+    '29':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 1
+    '30':
+      ==: org.bukkit.inventory.ItemStack
+      type: QUARTZ
+      amount: 7
+    '32':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHER_FENCE
+      amount: 4
+    '33':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOL
+      amount: 7
+    '34':
+      ==: org.bukkit.inventory.ItemStack
+      type: SOUL_SAND
+      amount: 20
+    '35':
+      ==: org.bukkit.inventory.ItemStack
+      type: SADDLE
+    '36':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fRock
+        lore:
+        - §cConsumable
+        - ''
+        - '§7■ Repair: §f3'
+        - §7■ §f3§7s Cooldown
+        - ''
+        - '§2Right Click: Item Throw'
+        - '§2Damage: 2'
+        - '§2Cooldown: 3'
+        - ''
+        - §7Use it to sharpen your weapons,
+        - §7or §ndamage§7 your enemies.
+        - ''
+        - §8§lTRASH ITEM
+        ItemFlags:
+        - HIDE_ATTRIBUTES
+        internal: H4sIAAAAAAAAAG2NwWuDMBSH36ErtjA6vPXeq5JpGF4KTW2YoaYpMVJ6kqhxCGuFzrGLf/xcC45C3+XB7/e+900BLLA5F0xRnmRkzWKmGE3A/QsyFUlx6CR7j1QWxizcdqU+6Q+z9FzUFU3zWTY/56XvIguehyc9L+FJSZJEY5gPcSh2Scppv0W8EYfdyoLrWPAy3FylbAMjKcLtGGZDIemeMPmP2PeIOu4pTG8Gso7pBGzStpc6/24Nb8q6qs3l6zGapr1vUaIcYU8XTo615+DAq5wg0NgJfGSwKfyqeHuFX2rFYBMtAQAA
+    '37':
+      ==: org.bukkit.inventory.ItemStack
+      type: SEEDS
+      amount: 3
+    '38':
+      ==: org.bukkit.inventory.ItemStack
+      type: YELLOW_FLOWER
+    '39':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOL
+      damage: 8
+    '41':
+      ==: org.bukkit.inventory.ItemStack
+      type: SEEDS
+      amount: 7
+    '43':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHER_STALK
+      amount: 6
+    '44':
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLD_BARDING
+    '51':
+      ==: org.bukkit.inventory.ItemStack
+      type: DIRT
+      amount: 11
+'12':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 307.4157959045346
+    y: 78.0
+    z: -3.784182352352695
+    pitch: 27.35359
+    yaw: -122.84607
+  name: Why_So_Dark
+  skin: '[]'
+  rotation: 3
+  slot: 4
+  inventory:
+    '0':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 3
+    '4':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      damage: 5
+      amount: 5
+    '7':
+      ==: org.bukkit.inventory.ItemStack
+      type: DIRT
+      amount: 14
+    '8':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 1
+      amount: 23
+    '9':
+      ==: org.bukkit.inventory.ItemStack
+      type: SUGAR_CANE
+      amount: 7
+    '13':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      damage: 5
+      amount: 5
+    '16':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHERRACK
+      amount: 64
+    '17':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOL
+      amount: 31
+    '18':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHERRACK
+      amount: 64
+    '22':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      damage: 5
+      amount: 2
+    '25':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 2
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §fRock
+        lore:
+        - §cConsumable
+        - ''
+        - '§7■ Repair: §f3'
+        - §7■ §f3§7s Cooldown
+        - ''
+        - '§2Right Click: Item Throw'
+        - '§2Damage: 2'
+        - '§2Cooldown: 3'
+        - ''
+        - §7Use it to sharpen your weapons,
+        - §7or §ndamage§7 your enemies.
+        - ''
+        - §8§lTRASH ITEM
+        ItemFlags:
+        - HIDE_ATTRIBUTES
+        internal: H4sIAAAAAAAAAG2NwWuDMBSH36ErtjA6vPXeq5JpGF4KTW2YoaYpMVJ6kqhxCGuFzrGLf/xcC45C3+XB7/e+900BLLA5F0xRnmRkzWKmGE3A/QsyFUlx6CR7j1QWxizcdqU+6Q+z9FzUFU3zWTY/56XvIguehyc9L+FJSZJEY5gPcSh2Scppv0W8EYfdyoLrWPAy3FylbAMjKcLtGGZDIemeMPmP2PeIOu4pTG8Gso7pBGzStpc6/24Nb8q6qs3l6zGapr1vUaIcYU8XTo615+DAq5wg0NgJfGSwKfyqeHuFX2rFYBMtAQAA
+    '26':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      amount: 8
+    '27':
+      ==: org.bukkit.inventory.ItemStack
+      type: ARROW
+      amount: 3
+    '30':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      damage: 5
+    '32':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      damage: 5
+      amount: 3
+    '34':
+      ==: org.bukkit.inventory.ItemStack
+      type: STICK
+      amount: 3
+    '35':
+      ==: org.bukkit.inventory.ItemStack
+      type: ARROW
+      amount: 2
+    '36':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHERRACK
+      amount: 64
+    '45':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 64
+    '46':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 3
+      amount: 2
+    '52':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 64
+    '53':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 64
+'13':
+  location:
+    ==: org.bukkit.Location
+    world: world_nether
+    x: 347.27735049699004
+    y: 73.0
+    z: -544.3000000119209
+    pitch: 66.14998
+    yaw: -100.80075
+  name: puh6769420
+  skin: '[]'
+  rotation: 3
+  slot: 4
+  inventory:
+    '1':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_HELMET
+      damage: 28
+    '2':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_CHESTPLATE
+      damage: 28
+    '3':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_LEGGINGS
+      damage: 28
+    '4':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_BOOTS
+      damage: 28
+    '18':
+      ==: org.bukkit.inventory.ItemStack
+      type: FURNACE
+      amount: 2
+    '19':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      amount: 64
+    '20':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 53
+    '21':
+      ==: org.bukkit.inventory.ItemStack
+      type: COAL
+      amount: 33
+    '22':
+      ==: org.bukkit.inventory.ItemStack
+      type: GOLD_INGOT
+      amount: 5
+    '23':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 1
+      amount: 3
+    '24':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHER_BRICK
+      amount: 2
+    '25':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_INGOT
+      amount: 12
+    '26':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOL
+      amount: 8
+    '27':
+      ==: org.bukkit.inventory.ItemStack
+      type: FEATHER
+      amount: 13
+    '28':
+      ==: org.bukkit.inventory.ItemStack
+      type: BONE
+    '29':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 3
+      amount: 5
+    '30':
+      ==: org.bukkit.inventory.ItemStack
+      type: BROWN_MUSHROOM
+    '31':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE
+      damage: 5
+      amount: 10
+    '32':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 64
+    '33':
+      ==: org.bukkit.inventory.ItemStack
+      type: WORKBENCH
+      amount: 2
+    '34':
+      ==: org.bukkit.inventory.ItemStack
+      type: DIRT
+      amount: 14
+    '35':
+      ==: org.bukkit.inventory.ItemStack
+      type: APPLE
+    '36':
+      ==: org.bukkit.inventory.ItemStack
+      type: SEEDS
+    '37':
+      ==: org.bukkit.inventory.ItemStack
+      type: BLAZE_ROD
+      amount: 2
+    '38':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHERRACK
+      amount: 3
+    '39':
+      ==: org.bukkit.inventory.ItemStack
+      type: COOKED_CHICKEN
+      amount: 15
+    '40':
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD
+      amount: 44
+    '41':
+      ==: org.bukkit.inventory.ItemStack
+      type: QUARTZ
+      amount: 27
+    '45':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_SWORD
+      damage: 113
+    '46':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_SPADE
+      damage: 50
+    '47':
+      ==: org.bukkit.inventory.ItemStack
+      type: IRON_PICKAXE
+      damage: 202
+    '48':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_AXE
+      damage: 43
+    '49':
+      ==: org.bukkit.inventory.ItemStack
+      type: NETHERRACK
+      amount: 63
+    '50':
+      ==: org.bukkit.inventory.ItemStack
+      type: COOKED_MUTTON
+      amount: 6
+    '51':
+      ==: org.bukkit.inventory.ItemStack
+      type: BUCKET
+    '52':
+      ==: org.bukkit.inventory.ItemStack
+      type: TORCH
+      amount: 37
+    '53':
+      ==: org.bukkit.inventory.ItemStack
+      type: GRILLED_PORK
+      amount: 29
+'14':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 352.59412124872034
+    y: 79.0
+    z: 190.3027817284331
+    pitch: 13.650125
+    yaw: -355.05084
+  name: Russbusssssss
+  skin: '[]'
+  rotation: 0
+  slot: 0
+  inventory:
+    '18':
+      ==: org.bukkit.inventory.ItemStack
+      type: YELLOW_FLOWER
+    '19':
+      ==: org.bukkit.inventory.ItemStack
+      type: DIRT
+      amount: 13
+    '20':
+      ==: org.bukkit.inventory.ItemStack
+      type: COAL
+      amount: 4
+    '45':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_SWORD
+      damage: 2
+    '46':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_SPADE
+    '47':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_PICKAXE
+      damage: 8
+    '48':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_AXE
+      damage: 26
+    '49':
+      ==: org.bukkit.inventory.ItemStack
+      type: COBBLESTONE
+      amount: 2
+    '50':
+      ==: org.bukkit.inventory.ItemStack
+      type: FURNACE
+      amount: 2
+    '51':
+      ==: org.bukkit.inventory.ItemStack
+      type: WORKBENCH
+    '53':
+      ==: org.bukkit.inventory.ItemStack
+      type: SAPLING
+      damage: 1
+'15':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 159.55237621437618
+    y: 73.0
+    z: 130.5206024599966
+    pitch: 75.90004
+    yaw: 8.09964
+  name: Russbusssssss
+  skin: '[]'
+  rotation: 0
+  slot: 0
+  inventory:
+    '46':
+      ==: org.bukkit.inventory.ItemStack
+      type: ARROW
+'16':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 241.25460239108688
+    y: 71.0
+    z: 59.08285145648324
+    pitch: 0.15000644
+    yaw: 1.5687548
+  name: PvPLogger1164
+  skin: '[]'
+  rotation: 0
+  slot: 0
+  inventory:
+    '31':
+      ==: org.bukkit.inventory.ItemStack
+      type: ROTTEN_FLESH
+      amount: 2
+'17':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: -65.69999998807907
+    y: 13.0
+    z: 682.6999999880791
+    pitch: 52.799976
+    yaw: -158.39981
+  name: G_Bekk
+  skin: '[]'
+  rotation: 2
+  slot: 3
+  inventory:
+    '53':
+      ==: org.bukkit.inventory.ItemStack
+      type: STONE_PICKAXE
+      damage: 27
+'18':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 3.8999925
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'19':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'20':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'21':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'22':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'23':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'24':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'25':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'26':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'27':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'28':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1
+'29':
+  location:
+    ==: org.bukkit.Location
+    world: world
+    x: 1847378.5348278289
+    y: 51.0
+    z: 1.1049868476491956E7
+    pitch: 20.999992
+    yaw: -72.510025
+  name: Koivi_25
+  skin: '[]'
+  rotation: 3
+  slot: 1

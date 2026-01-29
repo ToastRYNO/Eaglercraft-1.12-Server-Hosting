@@ -1,0 +1,6 @@
+uuid: 72e64683-e313-4c36-a408-c66b64e94af5
+skin: http://textures.minecraft.net/texture/5e89101d5cc74aa458021a060f6289a51a35a7d34d8caddfc3cdf3b2c9a071a
+profile: '{  "id" : "72e64683e3134c36a408c66b64e94af5",  "name" : "MHF_Squid",  "properties"
+  : [ {    "name" : "textures",    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc2ODI1NjY4OTM4NywKICAicHJvZmlsZUlkIiA6ICI3MmU2NDY4M2UzMTM0YzM2YTQwOGM2NmI2NGU5NGFmNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfU3F1aWQiLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWU4OTEwMWQ1Y2M3NGFhNDU4MDIxYTA2MGY2Mjg5YTUxYTM1YTdkMzRkOGNhZGRmYzNjZGYzYjJjOWEwNzFhIgogICAgfQogIH0KfQ=="  }
+  ],  "profileActions" : [ ]}'
+name: MHF_Squid

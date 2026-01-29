@@ -1,0 +1,47 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1769625513866
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769630166370
+  login: 1769629575657
+money: '0'
+last-account-name: GButterFan_67
+lastlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: -643.9696156041289
+  y: 64.0
+  z: -915.6345019476344
+  yaw: 56.822998046875
+  pitch: 6.300071716308594
+logoutlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: -1788.671643205489
+  y: 56.0
+  z: -1762.5709403370674
+  yaw: -75.59173583984375
+  pitch: 24.900039672851562
+homes:
+  home:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: -619.3000000119209
+    y: 63.0
+    z: -939.3130010860033
+    yaw: 55.1710205078125
+    pitch: 11.850061416625977

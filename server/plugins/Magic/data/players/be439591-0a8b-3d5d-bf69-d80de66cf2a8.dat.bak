@@ -1,0 +1,606 @@
+id: be439591-0a8b-3d5d-bf69-d80de66cf2a8
+name: ZeeMeky
+created: 1768402406289
+updated: 1769629873254
+last_cast: 1769627318705
+cooldown_expiration: 0
+last_death_location: 306.4458437464223,78.30421341792974,-4.657159501757148,world,-63.89997,41.54999
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 1
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe:
+  - blocks:
+    - 2186,62,339,world_nether|air
+    time_to_live: 0
+    name: Boon
+    mode: NO_PHYSICS
+  - blocks:
+    - 2183,61,337,world_nether|air
+    - 2184,64,336,world_nether|air
+    - 2186,62,338,world_nether|air
+    - 2184,62,339,world_nether|air
+    - 2185,63,335,world_nether|air
+    - 2186,63,336,world_nether|air
+    - 2186,63,337,world_nether|air
+    - 2183,61,342,world_nether|air
+    - 2184,64,342,world_nether|air
+    - 2181,61,340,world_nether|air
+    - 2183,61,336,world_nether|air
+    - 2186,64,335,world_nether|air
+    - 2183,62,340,world_nether|air
+    - 2185,62,335,world_nether|air
+    - 2187,61,338,world_nether|air
+    - 2187,64,342,world_nether|air
+    - 2185,63,342,world_nether|air
+    - 2186,63,341,world_nether|air
+    - 2183,63,335,world_nether|air
+    time_to_live: 0
+    name: Boon
+    mode: NO_PHYSICS
+  - blocks:
+    - 2182,62,340,world_nether|air
+    - 2184,62,341,world_nether|air
+    - 2185,62,340,world_nether|air
+    time_to_live: 0
+    name: Stun
+    mode: NO_PHYSICS
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells:
+  flare:
+    cast_count: 12
+    last_cast: 1768596958695
+    last_earn: 1768596952636
+    cooldown_expiration: 0
+    charges: 0.0
+  boon:
+    cast_count: 40
+    last_cast: 1768856432396
+    last_earn: 1768856432396
+    cooldown_expiration: 1768856438396
+    charges: 0.0
+  blind:
+    cast_count: 5
+    last_cast: 1768923611605
+    last_earn: 1768923534332
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow:
+    cast_count: 5
+    last_cast: 1768851919624
+    last_earn: 1768851917023
+    cooldown_expiration: 0
+    charges: 0.0
+  entangle:
+    cast_count: 1
+    last_cast: 1768850995599
+    last_earn: 1768850995799
+    cooldown_expiration: 0
+    charges: 0.0
+  appearanceshop:
+    cast_count: 1
+    last_cast: 1768596781299
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  cure:
+    cast_count: 0
+    last_cast: 1768922415529
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  blink:
+    cast_count: 11
+    last_cast: 1769024900741
+    last_earn: 1769024900740
+    cooldown_expiration: 0
+    charges: 0.0
+  stun:
+    cast_count: 14
+    last_cast: 1769107361522
+    last_earn: 1769107361521
+    cooldown_expiration: 0
+    charges: 0.0
+  upgrades:
+    cast_count: 20
+    last_cast: 1769028455499
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  controlsmenu:
+    cast_count: 3
+    last_cast: 1768597228918
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  reflect:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  lava:
+    cast_count: 11
+    last_cast: 1769028995592
+    last_earn: 1769028909282
+    cooldown_expiration: 0
+    charges: 0.0
+  spellshop:
+    cast_count: 3
+    last_cast: 1769013285057
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  effectshop:
+    cast_count: 2
+    last_cast: 1768575460549
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  bubble:
+    cast_count: 11
+    last_cast: 1768853014768
+    last_earn: 1768853012316
+    cooldown_expiration: 0
+    charges: 0.0
+  frost:
+    cast_count: 0
+    last_cast: 1768852621775
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  flamethrower:
+    cast_count: 1
+    last_cast: 1768853008463
+    last_earn: 1768853009312
+    cooldown_expiration: 0
+    charges: 0.0
+  recall:
+    cast_count: 2
+    last_cast: 1768576197312
+    last_earn: 1768506686269
+    cooldown_expiration: 0
+    charges: 0.0
+  missile:
+    cast_count: 30
+    last_cast: 1768404899016
+    last_earn: 1768404899008
+    cooldown_expiration: 1768404900016
+    charges: 0.0
+  fire:
+    cast_count: 2
+    last_cast: 1768927092976
+    last_earn: 1768927090010
+    cooldown_expiration: 0
+    charges: 0.0
+  progressmenu:
+    cast_count: 83
+    last_cast: 1769028454148
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  workbench:
+    cast_count: 15
+    last_cast: 1769112573440
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  aqualung:
+    cast_count: 2
+    last_cast: 1769627318716
+    last_earn: 0
+    cooldown_expiration: 1769627378716
+    charges: 0.0
+  fireball:
+    cast_count: 1
+    last_cast: 1768506548715
+    last_earn: 1768491051452
+    cooldown_expiration: 0
+    charges: 0.0
+  phase:
+    cast_count: 22
+    last_cast: 1769099777356
+    last_earn: 1769099682546
+    cooldown_expiration: 0
+    charges: 0.0
+  grow:
+    cast_count: 0
+    last_cast: 1769013117404
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  poison:
+    cast_count: 19
+    last_cast: 1768588142654
+    last_earn: 1768588144697
+    cooldown_expiration: 0
+    charges: 0.0
+  boon|3:
+    cast_count: 245
+    last_cast: 1769115527709
+    last_earn: 1769115435148
+    cooldown_expiration: 1769115533709
+    charges: 0.0
+  boon|2:
+    cast_count: 50
+    last_cast: 1768921630828
+    last_earn: 1768921576859
+    cooldown_expiration: 1768921636828
+    charges: 0.0
+  torch:
+    cast_count: 2
+    last_cast: 1768928964965
+    last_earn: 1768927379323
+    cooldown_expiration: 0
+    charges: 0.0
+  push:
+    cast_count: 2
+    last_cast: 1768596998910
+    last_earn: 1768596983732
+    cooldown_expiration: 1768597003910
+    charges: 0.0
+  blast:
+    cast_count: 1
+    last_cast: 1768588081063
+    last_earn: 1768588081062
+    cooldown_expiration: 0
+    charges: 0.0
+  peek:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  monster:
+    cast_count: 9
+    last_cast: 1769013316955
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  pull:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  wandinstructions:
+    cast_count: 6
+    last_cast: 1768597245214
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  cloak:
+    cast_count: 37
+    last_cast: 1769107348917
+    last_earn: 1769107347768
+    cooldown_expiration: 0
+    charges: 0.0
+  curse:
+    cast_count: 0
+    last_cast: 1768939595525
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  colorshop:
+    cast_count: 1
+    last_cast: 1768506586163
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  missile|4:
+    cast_count: 127
+    last_cast: 1769114132669
+    last_earn: 1769107363723
+    cooldown_expiration: 0
+    charges: 0.0
+  wither:
+    cast_count: 3
+    last_cast: 1768849740842
+    last_earn: 1768849312692
+    cooldown_expiration: 0
+    charges: 0.0
+  missile|2:
+    cast_count: 50
+    last_cast: 1768491804393
+    last_earn: 1768491804383
+    cooldown_expiration: 1768491805393
+    charges: 0.0
+  collapse:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  missile|3:
+    cast_count: 133
+    last_cast: 1768849247237
+    last_earn: 1768849247206
+    cooldown_expiration: 1768849248237
+    charges: 0.0
+wands:
+  wand:
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_HOE
+      damage: 2
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §3Wand
+        lore:
+        - §2Student §rMagic Wand
+        - §3§oBound to ZeeMeky
+        - Knows 32 Spells
+        - '§eMana: 100'
+        - '§eMana Regeneration: 15/s'
+        - §8------------------------
+        - §b• §f§fSwing §7(§a§r §7Left-Click§r §7) §7to cast §6Magic Missile
+        - §b• §f§fInteract §7(§a§r §7Right-Click§r §7) §7to open the spell
+        - §7 inventory
+        - §b• §f§eChange controls using an §benchant table
+        enchants:
+          LUCK: 1
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAE1W95MURRTuYy/sLbHAUJaWhYpiAOvk4AAjKCgoByqFAcPaM9O702zP9NA9c8uhGDH8YM5ixrIwiwGzWGX4Q/xP/N7r2ZP5qbvn5fe9r7slxJAY7ilVDLXEcF/mSVM0S5UVRpZqcDBi+7lyYmyvUtOqN9sUi1Wno+KyXUhX6tgoIaDFQm2diBWRWju5cd3GK1ZPyA3R6slkXbI66kxtXJ1smEjU1FTcWSM3NMWwjm0uWn1rk3Zq1ZVrGmI0tWUkncDXEGMzynkNESFGW2KxL5QxbZ3PqLy0brYhRjpGOrgWSxuikdkIq7OgFZvKl4psnIudR4g9ClAsb4gWtHUe64gPzoc/Z+OeKrG5APYip/Mu1hc2xHBcsWmYWBDbLEMZ2D+OVjZQICfjXhC+GIpdbYzH+lI4dKpjUJqwG8kqr2OsL2uI8cIao3MqqxATtHd2HyQthTpJ6TjrSW8UDgziKnTcw3YtjPaVLFPOaR1i62iObR4tpcuwnOLSZSGi9ZS2NiqPSeoq/CqsKyXFfjVqUKbO9n3fugQH18BvkUpPki3EZHQ3LfNg51rsXRVFyumD9P86xOWQQ6LZ8Ca478IUlgvgw6eoHsW7Ge5LlSdOk8frodSTme5JtnED/OXkA+stVObUFlhupVLZKqfjG3FcWk/1vAnLovIplqdDIrWOA91GHmSmCu7cdnjwaeV0TxFUboYgmseCiykuALQ3i80tMGZ0h1R2QMYpz+rTVHnrOKWdMAVseB8KsIvUC5t36d+t2CQyk7y5DRHAu9Mdsnw7CgVUdpUMJb8DJiWQRvnfiX+RtZkvMR7Y3wUXqbU9D6RjezcaIh2q2K6buhf/Ew2vnht2D/4nTnZtHklG370ApFMxNu2EQIGj+5BYXvVI+3547ssAxjb1x5YWywcQe4ROMuxXclGckgQc2RBLAOTEIBmbt30mudoRjQZ7wWYJQqLo6ggugl0gjUzFcOf74A6sE2qKdblMyKNi1GnP03smNPrWdLDsEGYrR1Xr8mih55jyerRSmh+pTbciNQ0bmSoVD8g+uIL5mKI7DzX1VaFcT7NajwIExoxm6jDwUf/JYLArSxP6uZ9m3EgeMprxQikC7DIIZTavSaNZN0w5yUqOJlV3u7OR5HH0jEm2fk5IuQxUUTbEfB4lEqyoJBVB0VhJasNEE0YnJDnDkyOJsPoEXluZqHKU8gFCjgtDdQkVN9NMF7OkIT0ZPQgNMCCC4242EF4AUJjKByHpS67fCFNkSP0hiIEufRqFrA5BLLIZhfAw4UHVfPcItSrV5OhRQE8dKKFfaQbFYzSvAf+PcwdQMpo67J9AJXJVEYawO0whyrLdAbNj+yQKE0KMTKCIp6ji2hNJBapvpJKa8jRWpaT4noEDUFQvAouR7zGYlPsraSoOHzy/MJhEHYuCzTyLPGZkHmJ9DpYSSTB7niDgFHBJQi8Qt6oZXQYafpEGHu1CmSjll+j6kEXd0JepALjgUvjlLF+Bh+6AiF+lwiecBSf9GvGD9oGPXyeYK0XZv0GVNnw7vUkdTQPU3wL6I4AFVygszJD5Iw2xKE6lzk8l4behnoShfIe4QjsfWxug+i4xpWLSfI/7yYEMMcox01ivQH6x06BAZpP3gxRF+AFVC2SuqEYfolq48rE6WitTlxZSk3HxDUbmIxijZwHYkiwcI6hIjvwTun6kS5iAPx1MZ6rY6WfEu3JGYjlO9ISRp9A+xxqGOZEvGvQYiMjql6gLgIq5p2uK/y5CdDHj4yvI1Va/pvKjGAMEHgfIiLYrvAl0SUl9Mwc7U18439IMpiGZ74gSQYKMru/hFL3T4CLgiZFxAvZTa2YHuj9ABOSIwsuyDEzwI5GkrO+An/A/eJujvZ+pPcgEy1/mYgHvs/Kvcwh2ioPG2W+IjwGH9e9zF0M9picJfNjz3z8HUw+2JFd/UWYgLIr0bwj2dY3S+QQAtFkWfCGeRggsA5z+wdydEd5b/7+q2nF9C89rIp+4BDLbgZ0HA9sSY+Hx5/HkY4lQsCGxqH4UhpvGD8FCfYIIQOJnr1fxZDSp1k/EE51VE6tO3RKpBmqh52jX2P4QFvMBFWeLQsLe0LhYurlEu6OqVNM20R2Ni6NFCsOiuWfP9i3TeD4dOXj86KGPt/07LMbpaIdCy45tOvlHcvhEZ1SMbuZHxqYVgj88QXcbXMPNDFVM+aW7cM7FTurcsq7Cm1bHl4em78aNgXtufFdBMAhzT1ZYdunW/ZUuMtRx+SA8If4DkgvSqV8LAAA=
+    wand:
+      template: wand
+      owner: ZeeMeky
+      effect_particle: ''
+      owner_id: be439591-0a8b-3d5d-bf69-d80de66cf2a8
+      icon: wood_hoe:2
+      hotbar: 0
+      version: 6
+      spell_inventory:
+        flare: 18
+        mob: 25
+        cluster: 30
+        sparkle: 32
+        invincible: 34
+        rocket: 35
+        bring: 37
+        cure: 30
+        commandspell: 39
+        tracking: 40
+        gills: 42
+        reflect: 42
+        music: 43
+        pollinate: 48
+        projector: 51
+        frost: 6
+        lockpick: 52
+        weather: 53
+        fire: 2
+        farm: 54
+        homing: 55
+        silence: 59
+        portal: 60
+        throwsword: 61
+        phase: 10
+        lightning: 62
+        rubberize: 63
+        rolldice: 64
+        grow: 12
+        shrink: 65
+        tendril: 66
+        kamikaze: 67
+        night: 68
+        chop: 69
+        mount: 70
+        toss: 71
+        push: 21
+        horse: 72
+        tamepet: 73
+        shuriken: 74
+        curse: 15
+        sticky: 75
+        lift: 76
+        reset: 77
+        force: 78
+        blessing: 79
+        sponge: 80
+        damage: 81
+        petrify: 82
+        vengeance: 86
+        anvil: 87
+        boomstown: 88
+        hookshot: 89
+        arrow_fire: 90
+        disposal: 91
+        dragonball: 92
+        recall_death: 93
+        nuke: 94
+        walls: 95
+        goto: 96
+        bubble: 39
+        stream: 97
+        kindletron_smash: 98
+        recall: 16
+        fireball: 38
+        mine: 99
+        sweep: 100
+        tornado: 101
+        poison: 23
+        wolf: 102
+        fury: 103
+        counterspell: 104
+        railgun: 105
+        meteor: 106
+        torch: 33
+        superkill: 107
+        familiar: 108
+        kill: 109
+        gatling: 113
+        blast: 37
+        peek: 19
+        monster: 8
+        boomerang: 114
+        piggyback: 115
+        pull: 28
+        torture: 116
+        phasebackup: 117
+        cloak: 4
+        glide: 118
+        grab: 119
+        soulburn: 120
+        arrow: 41
+        smite: 121
+        gasp: 122
+        entangle: 3
+        arrow_ice: 123
+        stun: 5
+        fling: 124
+        flashbang: 125
+        bomb: 126
+        secure: 127
+        whip: 128
+        extinguish: 129
+        cage: 130
+        sunstrike: 131
+        neutron: 132
+        eat_food: 133
+        arrow_blink: 134
+        missile: 0
+        hat: 135
+        tag: 136
+        workbench: 7
+        aqualung: 25
+        arrow_grapple: 140
+        vanish: 141
+        day: 142
+        grenade: 143
+        levitate: 144
+        backflip: 145
+        capture: 146
+        earthquake: 147
+        gather: 148
+        admission: 149
+        disarm: 150
+        feed: 151
+        blob: 152
+        shell: 153
+        base_passive: 154
+        chainlightning: 155
+        dash: 156
+        airscooter: 157
+        tent: 158
+        boon: 1
+        blind: 36
+        critical: 159
+        boom: 160
+        volley: 161
+        emp: 162
+        blink: 13
+        sandblast: 163
+        platform: 167
+        wave: 168
+        harden: 169
+        superheal: 170
+        lava: 9
+        wound: 171
+        laser: 172
+        icbm: 173
+        flamethrower: 14
+        cat: 174
+        heal: 175
+        airstrike: 176
+        singularity: 177
+        arrow_light: 178
+        ghast: 179
+        breach: 180
+        disintegrate: 181
+        holylight: 182
+        masterattack: 183
+        rarify: 184
+        arrow_poison: 185
+        tame: 186
+        arrow_shock: 187
+        arrow_regular: 188
+        earth: 189
+        arrow_bomb: 190
+        growth: 194
+        arrowrain: 195
+        grant: 196
+        wither: 11
+        collapse: 20
+        stash: 197
+      hotbar_inventory_count: 2
+      active_spell: missile
+      effects:
+        activate: ''
+      effect_bubbles: true
+      effect_color: 7ec3b3e70c0f,0,7ec3b3e70c0f
+      page: 0
+      glow: true
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: automatic
+data:
+  sp: 471.0
+  wand_appearances:
+    glow: true
+  wand_colors:
+    purple: true
+  wand_effects:
+    bubble: true
+properties:
+  version: 6
+  ignore_particles: true
+classes:
+  caster:
+    spell_levels:
+      missile: 4
+      boon: 3
+    spells:
+    - flare
+    - boon
+    - blind
+    - arrow
+    - entangle
+    - cure
+    - blink
+    - stun
+    - reflect
+    - lava
+    - bubble
+    - frost
+    - flamethrower
+    - recall
+    - missile
+    - fire
+    - workbench
+    - aqualung
+    - fireball
+    - phase
+    - grow
+    - poison
+    - torch
+    - push
+    - blast
+    - peek
+    - monster
+    - pull
+    - cloak
+    - curse
+    - wither
+    - collapse
+  mage:
+    effect_color: b669d117a364,6500599fd675,3b9ec7cfe56b
+    mana_timestamp: 1769629873225
+    mana: 100.0
+    path: student
+transient_modifiers: {}
+active_class: mage
+health: 20.0

@@ -1,0 +1,38 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1769154772513
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769620727137
+  login: 1769620721437
+money: '0'
+last-account-name: Toast_RYN
+lastlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: 235.09950517150688
+  y: 74.0
+  z: 79.16480713749034
+  yaw: 86.85028076171875
+  pitch: 17.699996948242188
+logoutlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: 242.88639579514296
+  y: 71.0
+  z: 80.99857273542545
+  yaw: 91.50003051757812
+  pitch: 33.75002670288086

@@ -1,0 +1,131 @@
+id: 25cb6fef-f365-3aa0-94a4-32e6df27afff
+name: Why_So_Dark
+created: 1768409072940
+updated: 1769629693789
+last_cast: 1769109202973
+cooldown_expiration: 0
+last_death_location: 271.7105750472916,75.02442408821369,79.91849483077651,world,103.950005,5.250001
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 1
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells:
+  spellshop:
+    cast_count: 0
+    last_cast: 1768850059544
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  missile:
+    cast_count: 30
+    last_cast: 1769011376545
+    last_earn: 1769011376540
+    cooldown_expiration: 1769011377545
+    charges: 0.0
+  appearanceshop:
+    cast_count: 0
+    last_cast: 1768506752919
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  progressmenu:
+    cast_count: 10
+    last_cast: 1768850058488
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  workbench:
+    cast_count: 1
+    last_cast: 1769108703504
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  upgrades:
+    cast_count: 2
+    last_cast: 1768506770343
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  missile|2:
+    cast_count: 16
+    last_cast: 1769109202974
+    last_earn: 1769109202973
+    cooldown_expiration: 1769109203974
+    charges: 0.0
+  controlsmenu:
+    cast_count: 1
+    last_cast: 1768576873553
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+wands:
+  wand:
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_HOE
+      damage: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §3Wand
+        lore:
+        - §7Beginner §rMagic Wand
+        - §3§oBound to [monkey]~Binks
+        - Knows 2 Spells
+        - '§eMana: 50'
+        - '§eMana Regeneration: 5/s'
+        - §8------------------------
+        - §b• §f§fSwing §7(§a§r §7Left-Click§r §7) §7to cast §6Magic Missile
+        - §b• §f§fInteract §7(§a§r §7Right-Click§r §7) §7to open the spell
+        - §7 inventory
+        - §b• §f§eChange controls using an §benchant table
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAEVQzU7bQBCeEBMcQ0EKqGcOiBOpsJ1sk54KgkOkAgfECYE1Xs82K9u7Zr1JxAVx7JW34Mrz9GW6dgXMbb75+X4CgA54OVHVCcBbocp88C2VVYGW3oF1vVJkYPu21Cqnx7unU6ny2oct5FYuKakrKgrYKGVdy4IcTkIQtwnXhTZwGEYsGgkK0ywMj0Yc2ZRNY8a5OEI2jimeTJBxd+a3NInM4CAa85QJEkMRs/EwRjweTkc4GsYRsUxE31EI4YMnuVYQrLTOkrmmH2EXNpZkaulQgF4AO62yRKolKavNY/dDpJtDF/orbfKUFJ+7ds0BX+fapmg+L5yHhbLQpNSBzYXKjK4qTAvq9GFwYq2R6cLShc6kkI45aDY98G9uZmcXurZ/nmfs79vM86DfQL8Ia/sy2Xtdv4+ee9A7KZvvPw+gLWfoutAW/BKlmrfJf/mguMSSYPc3uYQk/4bWIs+vK6LMubiqyKD977r50u4Ozh8Wsiqdjf13eQD/ALcZ+CvvAQAA
+    wand:
+      template: wand
+      owner: '[monkey]~Binks'
+      active_spell: missile
+      effect_color: 12624fe1bd11,4ca696936ccf,a653e388a6ce
+      owner_id: 25cb6fef-f365-3aa0-94a4-32e6df27afff
+      icon: wood_hoe:1
+      version: 6
+      spell_inventory:
+        missile: 0
+        workbench: 2
+      hotbar_inventory_count: 1
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data:
+  sp: 133.0
+properties:
+  version: 6
+classes:
+  caster:
+    spells:
+    - missile
+    - workbench
+    spell_levels:
+      missile: 2
+  mage:
+    effect_color: e0caaf987247,8788c2a4c66,f7aa40fbee2b
+    mana_timestamp: 1769629693690
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 20.0

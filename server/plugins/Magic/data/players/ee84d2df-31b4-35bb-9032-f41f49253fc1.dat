@@ -1,0 +1,321 @@
+id: ee84d2df-31b4-35bb-9032-f41f49253fc1
+name: Helti_35
+created: 1768319846636
+updated: 1769624859848
+last_cast: 1769103087842
+cooldown_expiration: 0
+last_death_location: 205.54140569406658,73.0,10.311777264186484,world,-323.55054,90.0
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 1
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells:
+  blind:
+    cast_count: 1
+    last_cast: 1769020700746
+    last_earn: 1768508511932
+    cooldown_expiration: 0
+    charges: 0.0
+  wandinstructions:
+    cast_count: 1
+    last_cast: 1768497759304
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  spellshop:
+    cast_count: 0
+    last_cast: 1769020669598
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  poison:
+    cast_count: 0
+    last_cast: 0
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  arrow:
+    cast_count: 12
+    last_cast: 1768945826635
+    last_earn: 1768945815224
+    cooldown_expiration: 0
+    charges: 0.0
+  recall:
+    cast_count: 2
+    last_cast: 1769102802693
+    last_earn: 1769102810293
+    cooldown_expiration: 0
+    charges: 0.0
+  missile:
+    cast_count: 30
+    last_cast: 1768489396023
+    last_earn: 1768489394299
+    cooldown_expiration: 1768489397023
+    charges: 0.0
+  progressmenu:
+    cast_count: 16
+    last_cast: 1769020668596
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  upgrades:
+    cast_count: 4
+    last_cast: 1769020650646
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  missile|2:
+    cast_count: 50
+    last_cast: 1768491005198
+    last_earn: 1768491005189
+    cooldown_expiration: 1768491006198
+    charges: 0.0
+  missile|3:
+    cast_count: 69
+    last_cast: 1769103085994
+    last_earn: 1769102727488
+    cooldown_expiration: 0
+    charges: 0.0
+wands:
+  wand:
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_HOE
+      damage: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §3Wand
+        lore:
+        - §7Beginner §rMagic Wand
+        - §3§oBound to ~helti
+        - Knows 5 Spells
+        - '§eMana: 50'
+        - '§eMana Regeneration: 5→§f(§b4§f)§d/s'
+        - §8------------------------
+        - §b• §f§fSwing §7(§a§r §7Left-Click§r §7) §7to cast §6
+        - §b• §f§fInteract §7(§a§r §7Right-Click§r §7) §7to open the spell
+        - §7 inventory
+        - §b• §f§eChange controls using an §benchant table
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAE1WV5cURRSudZZldwEDnuNRTKiIicWNsIsJjqCiBBXB8OBY3V09XUx1V1NdveOiYsIcH8w5B3wwYM6RB9Rz/As++Tf87q2Z1d2Xqqm66bvf/aqHhegT/W2lyr5h0d+RRTIoFthOoZwY2Jcp4/WgGPQqL430qndhsUpTFftmbI11YuXY2pnRSE5Pj44lalU6NZ2umZyKxqeT6VXp9EQ0mqRRmo5H8MN+mzoRK5SankzGk3RkYiyaHJmYiqKRmdGJ8ZF0ciydnBmfmkjjsUHRr2NbiOGOtUkzs2rd2LA4qiqVMU1dzKrCWzfXEI3cRkKI/oZYWJXStY3CbqAhFqRGOlovxEls6sqjJiEWNMQwrHUR64ivHt8QA87GbeWxOQF2kdNFC+tlDdEf1+zixIZYHNs8R/UcHz+d1AAuTsbtcPlkGLa0MRXWpyCgU6kBRNidipO8rnSM9fKGGCqtMbogNIU4jfbO7sZNS8mdTmk7W5HdGQhgkFep4za2K+C0o6TPuIozkVuqObeVtJQux/IswkAbVcR0cA4Ky2we8jsbm9I6Lyn3c4GBz5ztVB3rEvxwHuKWmazIbAQ5Gd3KfBEsV2Hv6ihSTu+l89XIy6GGRHOU8xG+BVdYjiJGlQE9yncMLgtyg/UkTNoy123JHiaQpldF4jQlM04wZ7bEcoqgsnVBNmvws7cV4bkWy7KuMiyncSOzjhOdITcyVyV3bh1iVFntdFsV2F6Ai2geX7yQ8vKAcQ6bi+DM6JRMLsYdpyo2v4SQt45LuhSuwI2qCgBshHkic9mis8vIV2kL3mxCBojudEqeLwdQYGVLyYD/FXApwTQqcjPOImvzymMGsL8SITJr21VmKfpVaIh0QLHZbeoWnCcagSpu2FacJ062bBFJZt82ENKpGJtmQqTAT9tRWFG3yfpq6on1FstrkURHBl5ewzg4JYkr12EToa08Azsa4mgQOTEoxhbNKpeM9k4aDY6CTR9Souy6GexCDHCLrK9HjKoDCcH6BmqKdYVMKPqNzDpdWar5Jlh0rEmxvJk4WztCrUnDIrVp1XRH8qCBAcr1Bu0W+MiVVzwgEXCs6lK5tubDBKERLqZsY0oQLDNa0lWFGN1bKWK0pDehn61uL5STvG8TvZQi0mpczG3RlYrdNJ261ZqLJI+gIXEwkqczY06y9zyU7INUFA2xiEeJjGqCxBIVjZXkoiSZMDqhm3t4ciSJlyPy2tpEtSMUKmKOC0N1BIGba5YLTxayIqc1LKCAqIAbCB0cCgQKU7kXe+hflUWhxttZD0P9txENVFfZ9sFlZHNK4g4sK89tuJNalWkKdBeop271MK01k+JumtcwDPdwNwAXTR329wKJQtXEIez2U4rSN1PIN7b3AZiQYmSCRNxPaOuKFAs7ASnPJGH7AFZeUqoPNsSSYAOgypLvPQS3ck8tTc3VPIIcoGLtCKpH6T2M6mZlEXJ9FJ4SSTR7jCjgFHhJPh4nbVWz2gcZfoIGHu0CQlTyk/RgyLLb0KcIAOl8hphc5dOEdcKJc53PImKrJ8zPkFjoKujxc0Rzpaj65wlnwy/VC9TRLJD7RfA9AlmapYS7WXL/UkMcGWdSF/8X4ZdhnoShfIW0QrsqtjbQ9FVSSsWi+RozFINMcHJnOcPXUV/sNCSQ1eSNcEIZvkloQcwVYfQW0MJLj9XbXT/UpXeoyXj4esx/F87oawBqSR7eI6pIzvx9enCkS1iAD/QmNVMc9AMSIkw2pfYRabCclVh+iJ/hmAv5uEEvfkRePwEu4C/mnp4pPj2I7GLmx6e41/X6GfUCYPQY+DlIRrJd4+3Xnor6giYuC6l/NU9B032ZviQVhCIydb5GUPROQ31AN2bGN/CfWTPXu/8trkAcAbz0PqjCdySSsvsGfI/zEGFe9n6g9qASLH+cjw/dZ+Of5gnuFCeN335Gxkw4rH+Zfxi6Q/orkQ17Pv2tN/UQUAp1iGqFqlGmh3Gxo7us/J0IgDbLkh/EP4iBPtDpT8zdwlnIbSAzPpyOw5sUSfffN1Yz7r7JffhfhBY6W5YSL0ffkFi6wQP7qPZqq010quFomG72i8GdOzdv3IpvmX92LTvm4P71cb8Yop+2KOB34C/196HDpj0gBjbwi79+heA/fPTtMHgTB3OUlPHX5pL5ENsIxmNbCl+ROl4dOrAD0o1XYGh7ST0JRZAXvrt0055alznKWN5LT4h/AaK0iVLzCgAA
+    wand:
+      owner: ~helti
+      template: wand
+      effect_color: 1790ba8801de,f58f645b28d8,f83b0dfbff2b
+      owner_id: ee84d2df-31b4-35bb-9032-f41f49253fc1
+      icon: wood_hoe:1
+      spell_inventory:
+        mob: 4
+        sparkle: 6
+        flare: 7
+        cluster: 5
+        invincible: 24
+        rocket: 25
+        bring: 26
+        cure: 27
+        commandspell: 28
+        tracking: 29
+        gills: 30
+        reflect: 31
+        music: 32
+        pollinate: 33
+        projector: 34
+        frost: 35
+        lockpick: 36
+        weather: 37
+        fire: 38
+        farm: 39
+        silence: 41
+        homing: 40
+        portal: 42
+        throwsword: 43
+        phase: 45
+        lightning: 44
+        rubberize: 46
+        rolldice: 47
+        grow: 48
+        shrink: 49
+        night: 52
+        kamikaze: 51
+        tendril: 50
+        chop: 53
+        mount: 54
+        toss: 55
+        push: 56
+        horse: 57
+        tamepet: 58
+        shuriken: 59
+        curse: 60
+        sticky: 61
+        lift: 62
+        reset: 63
+        force: 67
+        blessing: 68
+        damage: 70
+        sponge: 69
+        petrify: 71
+        vengeance: 72
+        anvil: 73
+        boomstown: 74
+        hookshot: 75
+        arrow_fire: 76
+        disposal: 77
+        dragonball: 78
+        recall_death: 79
+        nuke: 80
+        goto: 82
+        walls: 81
+        stream: 84
+        bubble: 83
+        kindletron_smash: 85
+        recall: 1
+        fireball: 86
+        mine: 87
+        sweep: 88
+        tornado: 89
+        poison: 90
+        wolf: 94
+        fury: 95
+        railgun: 97
+        counterspell: 96
+        meteor: 98
+        superkill: 100
+        torch: 99
+        familiar: 101
+        kill: 102
+        gatling: 103
+        boomerang: 107
+        peek: 105
+        monster: 106
+        piggyback: 108
+        blast: 104
+        pull: 109
+        torture: 110
+        phasebackup: 111
+        cloak: 112
+        glide: 113
+        grab: 114
+        soulburn: 115
+        arrow: 2
+        smite: 116
+        gasp: 117
+        entangle: 121
+        arrow_ice: 122
+        flashbang: 124
+        fling: 123
+        secure: 126
+        bomb: 125
+        stun: 127
+        whip: 128
+        extinguish: 129
+        cage: 130
+        sunstrike: 131
+        neutron: 132
+        eat_food: 133
+        arrow_blink: 134
+        missile: 0
+        hat: 135
+        tag: 136
+        arrow_grapple: 137
+        aqualung: 139
+        workbench: 138
+        vanish: 140
+        day: 141
+        grenade: 142
+        levitate: 143
+        backflip: 144
+        capture: 148
+        earthquake: 149
+        admission: 151
+        gather: 150
+        disarm: 152
+        feed: 153
+        blob: 154
+        shell: 155
+        base_passive: 156
+        chainlightning: 157
+        dash: 158
+        airscooter: 159
+        tent: 160
+        blind: 3
+        boon: 161
+        critical: 162
+        boom: 163
+        volley: 164
+        emp: 165
+        blink: 166
+        sandblast: 167
+        platform: 168
+        wave: 169
+        harden: 170
+        superheal: 171
+        wound: 176
+        lava: 175
+        laser: 177
+        icbm: 178
+        flamethrower: 179
+        cat: 180
+        heal: 181
+        airstrike: 182
+        singularity: 183
+        ghast: 185
+        arrow_light: 184
+        breach: 186
+        disintegrate: 187
+        holylight: 188
+        masterattack: 189
+        rarify: 190
+        arrow_poison: 191
+        tame: 192
+        arrow_shock: 193
+        arrow_regular: 194
+        earth: 195
+        arrow_bomb: 196
+        growth: 197
+        arrowrain: 198
+        grant: 202
+        wither: 203
+        collapse: 204
+        stash: 205
+      version: 6
+      hotbar_inventory_count: 1
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data:
+  sp: 78.0
+properties:
+  version: 6
+classes:
+  caster:
+    spell_levels:
+      missile: 3
+    spells:
+    - blind
+    - poison
+    - arrow
+    - recall
+    - missile
+  mage:
+    effect_color: 55890bf945d9,a3fd90ae1e69,8ed42bdfc8fb
+    mana_timestamp: 1769624859748
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 20.0

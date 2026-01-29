@@ -1,0 +1,35 @@
+id: 43971cf0-80c8-3c79-a8c1-1d3950b61181
+name: unbustablenut
+created: 1768316599601
+updated: 1769629272689
+last_cast: 0
+cooldown_expiration: 0
+last_death_location: 240.88380934259482,71.0,84.24896890366804,world,-144.75044,33.150005
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 0
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells: {}
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data: {}
+properties:
+  version: 6
+classes:
+  caster: {}
+  mage:
+    effect_color: aa12290ca659,14e35a586796,4e5d1105d49
+    mana_timestamp: 1769629272673
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 17.0

@@ -1,0 +1,35 @@
+id: bcf3603c-0e7f-3e1c-8cec-22f2885be688
+name: G_Bekk
+created: 1768938739061
+updated: 1769630018193
+last_cast: 0
+cooldown_expiration: 0
+last_death_location: -65.69999998807907,11.0,680.6999999880791,world,-158.39981,52.799976
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 0
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells: {}
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: automatic
+data: {}
+properties:
+  version: 6
+classes:
+  caster: {}
+  mage:
+    effect_color: 217ed511e790,cf561ee3f571,4a65475e1625
+    mana_timestamp: 1769630018094
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 20.0

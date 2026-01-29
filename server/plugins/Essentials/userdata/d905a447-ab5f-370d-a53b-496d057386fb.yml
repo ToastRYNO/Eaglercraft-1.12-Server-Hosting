@@ -1,0 +1,64 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1769622144444
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769630143613
+  login: 1769628080634
+money: '0'
+last-account-name: Zaho_69
+lastlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: 268.6816365389724
+  y: 72.0
+  z: 43.16578621449699
+  yaw: 270.5998229980469
+  pitch: 13.349998474121094
+nickname: zaho
+logoutlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: 16132.769750866564
+  y: 64.0
+  z: -24102.03845356812
+  yaw: -141.646240234375
+  pitch: 16.350034713745117
+homes:
+  home:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 16007.17311818764
+    y: 63.0
+    z: -24006.837620716276
+    yaw: -12.855329513549805
+    pitch: 52.05000686645508
+  cows:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 16132.2507176107
+    y: 64.0
+    z: -24064.73584230688
+    yaw: 183.64442443847656
+    pitch: 37.650054931640625
+  a:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 16135.2905687064
+    y: 63.0
+    z: -24101.358282513203
+    yaw: 13.694442749023438
+    pitch: 15.750038146972656

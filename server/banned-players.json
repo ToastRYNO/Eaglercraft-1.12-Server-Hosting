@@ -1,0 +1,50 @@
+[
+  {
+    "uuid": "d3737ba7-0c5a-3a44-9d83-a3f9115722ae",
+    "name": "Toast_RYNO_",
+    "created": "2025-12-04 15:44:30 +0000",
+    "source": "§f[§4Owner§f]higgers§r",
+    "expires": "forever",
+    "reason": "The Ban Hammer has spoken!"
+  },
+  {
+    "uuid": "c1c2e785-1fa1-3c65-ba84-04bde6a2b0ed",
+    "name": "penarbiter",
+    "created": "2025-12-04 19:08:30 +0000",
+    "source": "Console",
+    "expires": "forever",
+    "reason": "The Ban Hammer has spoken!"
+  },
+  {
+    "uuid": "7000b35d-8f7b-3f73-b82f-f38d3c26ec6d",
+    "name": "diddyblud67",
+    "created": "2025-12-04 19:08:52 +0000",
+    "source": "Console",
+    "expires": "forever",
+    "reason": "The Ban Hammer has spoken!"
+  },
+  {
+    "uuid": "22d6fc66-deb9-3615-baab-e7c9e2ae91fa",
+    "name": "G_Butter67",
+    "created": "2025-12-04 19:08:22 +0000",
+    "source": "Console",
+    "expires": "forever",
+    "reason": "The Ban Hammer has spoken!"
+  },
+  {
+    "uuid": "650bf366-b3dc-4a30-b2ba-21d127468c4d",
+    "name": "Remove",
+    "created": "2025-11-24 16:04:12 +0000",
+    "source": "Server",
+    "expires": "forever",
+    "reason": "Zreremove ban ZeeMeky"
+  },
+  {
+    "uuid": "a44d07fa-af3e-3756-99e9-2a99f0eff813",
+    "name": "goober",
+    "created": "2025-12-04 19:10:31 +0000",
+    "source": "Console",
+    "expires": "forever",
+    "reason": "The Ban Hammer has spoken!"
+  }
+]

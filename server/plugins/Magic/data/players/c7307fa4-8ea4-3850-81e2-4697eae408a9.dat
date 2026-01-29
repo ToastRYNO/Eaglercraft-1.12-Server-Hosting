@@ -1,0 +1,35 @@
+id: c7307fa4-8ea4-3850-81e2-4697eae408a9
+name: Ththigis_Gthiguy
+created: 1768328642475
+updated: 1769630093009
+last_cast: 0
+cooldown_expiration: 0
+last_death_location: -1.9999907300000012E7,76.0,-2.0000013699999988E7,world,-0.07091751,10.225183
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 0
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells: {}
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data: {}
+properties:
+  version: 6
+classes:
+  caster: {}
+  mage:
+    effect_color: e2b0cff5f2b6,c87f3306d452,fcfcf089e593
+    mana_timestamp: 1769630092910
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 15.713342666625977

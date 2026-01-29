@@ -1,0 +1,35 @@
+id: 26d4a85b-d626-375d-a1a4-2a99842d1ad4
+name: GButterFan_67
+created: 1768584141498
+updated: 1769630166465
+last_cast: 0
+cooldown_expiration: 0
+last_death_location: 356.69999998807907,66.0,-252.77434811632656,world,114.898315,82.65001
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 0
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells: {}
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data: {}
+properties:
+  version: 6
+classes:
+  caster: {}
+  mage:
+    effect_color: ac16eae561b2,a479f45e0e06,a4ae552ebaa9
+    mana_timestamp: 1769630166365
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 20.0

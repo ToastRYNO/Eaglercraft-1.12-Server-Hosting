@@ -1,0 +1,71 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1769629848406
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769629999896
+  login: 1769628612196
+money: '0'
+last-account-name: Elmo
+lastlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: 361.96804919881924
+  y: 76.0
+  z: -1670.4078254187868
+  yaw: 246.158447265625
+  pitch: 46.199951171875
+logoutlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: 2499.36842164717
+  y: 29.0
+  z: -6237.006828343701
+  yaw: 171.6014404296875
+  pitch: 11.999913215637207
+homes:
+  j:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 409.4103000503835
+    y: 70.0
+    z: -1698.904231537936
+    yaw: 29.25714874267578
+    pitch: 16.349964141845703
+  i:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 2263.4300658329857
+    y: 64.0
+    z: -4116.559448362506
+    yaw: -294.5501403808594
+    pitch: 1.8000552654266357
+  v:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 2565.5055553100688
+    y: 71.0
+    z: -4893.786798709132
+    yaw: 304.6432189941406
+    pitch: 12.450044631958008
+  b:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 2499.531175344216
+    y: 29.0
+    z: -6225.1191653429
+    yaw: 185.85223388671875
+    pitch: 7.35001802444458

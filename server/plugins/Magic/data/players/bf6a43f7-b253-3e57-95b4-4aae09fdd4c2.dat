@@ -1,0 +1,91 @@
+id: bf6a43f7-b253-3e57-95b4-4aae09fdd4c2
+name: Russbusssssss
+created: 1768404074177
+updated: 1769528949138
+last_cast: 1768578359286
+cooldown_expiration: 0
+last_death_location: 217.3493949236797,78.0,113.92761777942317,world,147.74963,1.0499972
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 1
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells:
+  effectshop:
+    cast_count: 0
+    last_cast: 1768577298988
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  missile:
+    cast_count: 21
+    last_cast: 1768577262429
+    last_earn: 1768577262428
+    cooldown_expiration: 1768577263429
+    charges: 0.0
+  progressmenu:
+    cast_count: 1
+    last_cast: 1768578359286
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+wands:
+  wand:
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_HOE
+      damage: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §3Wand
+        lore:
+        - §7Beginner §rMagic Wand
+        - §3§oBound to Russbusssssss
+        - §bFire a bolt of pure magic
+        - '§eCooldown: §6One second'
+        - '§7§9Range: §624 §9meters'
+        - §7Lasts for 10 seconds
+        - §eConsumes 15 §3MP
+        - §2Earns up to §620 §bSP
+        - '§eMana: 50'
+        - '§eMana Regeneration: 5→§f(§b4§f)§d/s'
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAD1Qy07CUBQ8DQXbIhtcutGEuKIGaAutK0l0oRFNJLjF+zhXbmh7a3sLf+I3GFf+hfpXlhqc5Gwmkzkz4wAYYK4RM8MBc0tSboGlMclionFPNNU2xRw6j2VR0OpqWHCIQiDTS6ZilcOZP+ChTyNBwmDY94Y44BN/zMgk7Hs+G3MRCaQirOxrt6Xk0KNiTHxPTFw6CjzXw2DiRgH1XZ8QHESCc5+NLDAlUyk4W6X4cqXwYtiAgw3mhaxYgFZVoF2mPFdZRmiMhg3dqda5pKXGmeJSyErrVErDBGuxuLmaqUK/Px8/fXzfNk2wd9QdkkJ/vn2d2j/tTQta00SVqb7sQY0qwjxWGqyEyHRVT9L5f3FPEoSjF6w6SXZOtCZsPc8QeQPshwxzov9y7lxqbff6tZRZgqk+2ccD+AUzkBWPiAEAAA==
+    wand:
+      template: wand
+      owner: Russbusssssss
+      effect_color: 40d84b9fa851,31e0d746ca78,34c6df9febf8
+      owner_id: bf6a43f7-b253-3e57-95b4-4aae09fdd4c2
+      icon: wood_hoe:1
+      version: 6
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data:
+  sp: 156.0
+properties:
+  version: 6
+classes:
+  caster: {}
+  mage:
+    effect_color: c415ff225a90,a2edcd9ebb03,77bb1a18819a
+    mana_timestamp: 1769528949087
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 17.00000762939453

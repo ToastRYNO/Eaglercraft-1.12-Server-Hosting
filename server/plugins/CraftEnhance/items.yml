@@ -1,0 +1,7 @@
+BLAZE_POWDER:
+  ==: org.bukkit.inventory.ItemStack
+  type: BLAZE_POWDER
+  amount: 2
+BLAZE_ROD:
+  ==: org.bukkit.inventory.ItemStack
+  type: BLAZE_ROD

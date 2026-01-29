@@ -1,0 +1,81 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: true
+ip-address: 0:0:0:0:0:0:0:1%0
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1769629583703
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1769630060260
+  login: 1769629978464
+money: '0'
+last-account-name: Why_So_Dark
+lastlocation:
+  world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+  world-name: world
+  x: 278.40282132164526
+  y: 72.0
+  z: 43.27870643801523
+  yaw: 100.20020294189453
+  pitch: 21.900009155273438
+logoutlocation:
+  world: dc1a576a-481a-458a-a883-36dfb09b95d7
+  world-name: arena
+  x: -811.0609551829898
+  y: 21.0
+  z: 95.13172071937734
+  yaw: 195.45042419433594
+  pitch: 26.249980926513672
+homes:
+  pk:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: -2480.6593310069093
+    y: 13.0
+    z: -2010.756901272098
+    yaw: 84.50608825683594
+    pitch: 71.93523406982422
+  a:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: -1397.6952016071832
+    y: 65.0
+    z: -645.3160374434897
+    yaw: -105.998779296875
+    pitch: 35.19551467895508
+  b:
+    world: 26ecb492-913d-4733-ab18-65720c837520
+    world-name: world_nether
+    x: -292.84160752594306
+    y: 71.0
+    z: -270.86863884532926
+    yaw: -21.590059280395508
+    pitch: 33.149986267089844
+  c:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: 13019.243757295118
+    y: 100.0
+    z: -14771.47502501526
+    yaw: -239.47093200683594
+    pitch: 45.149986267089844
+  d:
+    world: a643cd20-3b2d-4ca7-99d7-0b460f6c147c
+    world-name: world
+    x: -2622.699999988079
+    y: 8.0
+    z: -2095.9194614300327
+    yaw: 66.33586120605469
+    pitch: 51.05310821533203
+nickname: Binks
+jail: '5'

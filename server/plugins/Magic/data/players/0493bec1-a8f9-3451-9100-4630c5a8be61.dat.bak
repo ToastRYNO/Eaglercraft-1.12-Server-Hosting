@@ -1,0 +1,35 @@
+id: 0493bec1-a8f9-3451-9100-4630c5a8be61
+name: puh6769420
+created: 1768316620158
+updated: 1769627469858
+last_cast: 0
+cooldown_expiration: 0
+last_death_location: 347.27735049699004,71.0,-546.3000000119209,world_nether,-100.80075,66.14998
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 1
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells: {}
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data: {}
+properties:
+  version: 6
+classes:
+  caster: {}
+  mage:
+    effect_color: f16d27e7584d,bed1a466510b,939df303ebcf
+    mana_timestamp: 1769627469852
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 19.23333740234375

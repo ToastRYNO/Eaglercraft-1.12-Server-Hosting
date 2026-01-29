@@ -1,0 +1,35 @@
+id: 39370579-2f06-3467-9554-fc936cf4caef
+name: Toast_RYN
+created: 1768342583309
+updated: 1769620727185
+last_cast: 0
+cooldown_expiration: 0
+last_death_location: 4999978.5,9.0,5000005.5,arena,72.89996,31.050016
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 0
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells: {}
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data: {}
+properties:
+  version: 6
+classes:
+  caster: {}
+  mage:
+    effect_color: d6cdc488aed4,d023cd566b86,49089af0bbf1
+    mana_timestamp: 1769620727085
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 20.0

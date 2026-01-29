@@ -1,0 +1,114 @@
+id: fe578caf-f3f6-32b7-b12d-bd0a5f7eea33
+name: Elmo
+created: 1768316187381
+updated: 1769629873252
+last_cast: 1769114914397
+cooldown_expiration: 0
+last_death_location: 260.2659984036819,79.0,99.27893714164695,world,191.55003,15.74999
+fall_protection_count: 0
+fall_protection: 0
+brush:
+  map_id: -1
+  material: dirt
+  data: 1
+  schematic: ''
+  scale: 1.0
+  erase: true
+undo:
+  fd75ef45-1405-4640-870e-f4e669f55afe: []
+  a643cd20-3b2d-4ca7-99d7-0b460f6c147c: []
+spells:
+  spellshop:
+    cast_count: 0
+    last_cast: 1768921379355
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  missile:
+    cast_count: 30
+    last_cast: 1768491760032
+    last_earn: 1768491758075
+    cooldown_expiration: 1768491761032
+    charges: 0.0
+  colorshop:
+    cast_count: 0
+    last_cast: 1768923521424
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  progressmenu:
+    cast_count: 4
+    last_cast: 1769014717145
+    last_earn: 0
+    cooldown_expiration: 0
+    charges: 0.0
+  missile|2:
+    cast_count: 50
+    last_cast: 1768503187334
+    last_earn: 1768503182325
+    cooldown_expiration: 1768503188334
+    charges: 0.0
+  missile|3:
+    cast_count: 90
+    last_cast: 1769114914397
+    last_earn: 1769114912645
+    cooldown_expiration: 1769114915397
+    charges: 0.0
+wands:
+  wand:
+    item:
+      ==: org.bukkit.inventory.ItemStack
+      type: WOOD_HOE
+      damage: 1
+      meta:
+        ==: ItemMeta
+        meta-type: UNSPECIFIC
+        display-name: §3Wand
+        lore:
+        - §7Beginner §rMagic Wand
+        - §3§oBound to Elmo
+        - §6Level 3
+        - §bFire a bolt of pure magic
+        - '§eCooldown: §6One second'
+        - '§7§9Range: §648 §9meters'
+        - §7Lasts for 10 seconds
+        - §eConsumes 20 §3MP
+        - §2Earns up to §610 §bSP
+        - '§eMana: 50'
+        - '§eMana Regeneration: 5→§f(§b4§f)§d/s'
+        ItemFlags:
+        - HIDE_ENCHANTS
+        - HIDE_ATTRIBUTES
+        - HIDE_UNBREAKABLE
+        - HIDE_DESTROYS
+        - HIDE_PLACED_ON
+        - HIDE_POTION_EFFECTS
+        Unbreakable: true
+        internal: H4sIAAAAAAAAAD2QQU7CQBSGX6VCqRoTvIAL4ooaSi0FVpLIwgRkQVg3084bmTCdGdspxI1H8CTuPIM38BbewVgg+Jb/+/P9738ugAX2GlFbLthbIqkDjsFMC2LwKJyqrcQc7InIlAPnyBimJk6VUDnc+MMwDIfdQRBh2EkoCRhLg8EdizrBEPs9nyYk9bsVdQ+JOYU2wzAapIR5LGB9L+glkZf4PeoltEtCFiGSIHDA5qmS4G6VovFK4civQWODecErFaDuwmWhUYiYyw1Ko/LXap/xouACYT8WnJWS5kprkgi0mtAaG5PzpDQ4U5QzXsHcnc8GZ7l8fJipwnw33k5+p/ORDc2dNEVSmI/3xo8qvj7rUB9nqpTmvn0IqG5cCGXAyQiXq/2rLv4jnkiGcPWMVWme3hJjSLpeaERag+ZcY07MociOsve2Ji8l11nV5fp4HsAfm/Xc/6ABAAA=
+    wand:
+      template: wand
+      owner: Elmo
+      effect_color: 1955590837e5,bda3ffc384f7,39e621dbac10
+      owner_id: fe578caf-f3f6-32b7-b12d-bd0a5f7eea33
+      icon: wood_hoe:1
+      version: 6
+      spell_inventory:
+        missile: 0
+open_wand: false
+gave_welcome_wand: false
+resource_pack_preference: default
+data:
+  sp: 286.0
+properties:
+  version: 6
+classes:
+  caster:
+    spell_levels:
+      missile: 3
+  mage:
+    effect_color: 8b9440b4736,cd4fc23aa04e,81a77cd8b3cf
+    mana_timestamp: 1769629873225
+    mana: 50.0
+transient_modifiers: {}
+active_class: mage
+health: 20.0
